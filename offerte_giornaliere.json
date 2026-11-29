@@ -166,5 +166,26 @@
     "valutato_da": "llm",
     "recruiter": "",
     "modello": "Groq openai/gpt-oss-20b"
+  },
+  {
+    "title": "Salesforce Consultant - Senior Associate [ADV]",
+    "company": "PwC Italia",
+    "portal": "AziendeDirette",
+    "link": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Salesforce-Consultant---Senior-Associate--ADV-_739546WD/apply",
+    "date": "2026-11-18",
+    "snippet": "Milano, Milano, Italy",
+    "match_level": "Base",
+    "match_count": 0,
+    "city": "Milano",
+    "work_mode": "unverified",
+    "fetch_status": "ok",
+    "probabilita": 5,
+    "motivazione": "Testo dell'annuncio non recuperato: punteggio indicativo, calcolato dal solo titolo. Nessuna competenza rilevata nel testo. Gap: Salesforce. Non soddisfi: Salesforce richiesto",
+    "testo_completo": "Milano, Milano, Italy Siamo alla ricerca di un Salesforce Consultant - Senior Associate per gestire progetti di trasformazione del business in vari settori. Unisciti al nostro team per migliorare l'esperienza del cliente e generare risultati misurabili con le tecnologie Salesforce.",
+    "ral": "",
+    "dettaglio_modalita": "",
+    "valutato_da": "euristica",
+    "recruiter": "",
+    "modello": ""
   }
 ]
