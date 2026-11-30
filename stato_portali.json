@@ -2,9 +2,10 @@
   "LinkedIn": {
     "ultime_offerte": 150,
     "run_a_zero": 0,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
+      150,
       150,
       217,
       175,
@@ -43,16 +44,16 @@
       145,
       242,
       209,
-      194,
-      126
+      194
     ]
   },
   "MichaelPage": {
     "ultime_offerte": 350,
     "run_a_zero": 0,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
+      350,
       350,
       351,
       352,
@@ -91,7 +92,6 @@
       0,
       0,
       0,
-      0,
       0
     ]
   },
@@ -102,11 +102,12 @@
     "ultimo_errore": ""
   },
   "Wyser": {
-    "ultime_offerte": 14,
+    "ultime_offerte": 28,
     "run_a_zero": 0,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
+      28,
       14,
       30,
       30,
@@ -145,16 +146,16 @@
       35,
       15,
       35,
-      36,
       36
     ]
   },
   "LHH": {
-    "ultime_offerte": 258,
+    "ultime_offerte": 260,
     "run_a_zero": 0,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
+      260,
       258,
       258,
       258,
@@ -193,8 +194,7 @@
       267,
       271,
       270,
-      265,
-      267
+      265
     ]
   },
   "GiGroup": {
@@ -212,9 +212,10 @@
   "IQMSelezione": {
     "ultime_offerte": 46,
     "run_a_zero": 0,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
+      46,
       46,
       49,
       49,
@@ -253,14 +254,13 @@
       51,
       51,
       51,
-      51,
       51
     ]
   },
   "PRAXI": {
     "ultime_offerte": 69,
     "run_a_zero": 0,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
       69,
@@ -279,6 +279,7 @@
       69,
       69,
       69,
+      69,
       68,
       68,
       68,
@@ -301,8 +302,7 @@
       67,
       67,
       67,
-      66,
-      67
+      66
     ]
   },
   "Antal": {
@@ -313,8 +313,8 @@
   },
   "Hays": {
     "ultime_offerte": 0,
-    "run_a_zero": 103,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "run_a_zero": 104,
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
       0,
@@ -360,34 +360,34 @@
     ]
   },
   "ReverseGroup": {
-    "ultime_offerte": 18,
+    "ultime_offerte": 19,
     "run_a_zero": 0,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      20,
-      20,
-      20,
-      20,
-      20,
-      20,
       19,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
       19,
       19,
       19,
@@ -414,11 +414,12 @@
     "ultimo_errore": ""
   },
   "AziendeDirette": {
-    "ultime_offerte": 374,
+    "ultime_offerte": 371,
     "run_a_zero": 0,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
+      371,
       374,
       376,
       374,
@@ -457,16 +458,16 @@
       384,
       384,
       382,
-      381,
-      379
+      381
     ]
   },
   "JobsCh": {
     "ultime_offerte": 0,
-    "run_a_zero": 9,
-    "ultimo_run": "2026-11-30T08:51:11",
+    "run_a_zero": 10,
+    "ultimo_run": "2026-11-30T11:49:53",
     "ultimo_errore": "",
     "storico_conteggi": [
+      0,
       0,
       0,
       0,
@@ -502,7 +503,6 @@
       1,
       0,
       1,
-      0,
       0,
       0,
       0,
