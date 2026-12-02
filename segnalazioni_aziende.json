@@ -1,4 +1,41 @@
 {
-  "offerte": [],
+  "offerte": [
+    {
+      "titolo": "PRODUCTS AND SOLUTIONS",
+      "link": "https://www.sotecointernational.com/products-and-solutions/",
+      "azienda": "Soteco International Srl",
+      "citta": "Genova"
+    },
+    {
+      "titolo": "Our Products & Solutions",
+      "link": "https://www.sotecointernational.com/products-and-solutions/",
+      "azienda": "Soteco International Srl",
+      "citta": "Genova"
+    },
+    {
+      "titolo": "Customer Reserved Area",
+      "link": "https://www.sotecointernational.com/customer-reserved-area/",
+      "azienda": "Soteco International Srl",
+      "citta": "Genova"
+    },
+    {
+      "titolo": "commercialeu",
+      "link": "mailto:europe@sotecointernational.com",
+      "azienda": "Soteco International Srl",
+      "citta": "Genova"
+    },
+    {
+      "titolo": "consulenza e vendita",
+      "link": "https://www.gm4z.it/lavora-con-noi/",
+      "azienda": "Gruppo Mobili Quattrozeta Srl",
+      "citta": "Milano"
+    },
+    {
+      "titolo": "Propensione alla vendita/ Abilità commerciali",
+      "link": "https://www.gm4z.it/lavora-con-noi/",
+      "azienda": "Gruppo Mobili Quattrozeta Srl",
+      "citta": "Milano"
+    }
+  ],
   "autocandidature": []
 }
