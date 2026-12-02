@@ -1,10 +1,11 @@
 {
   "LinkedIn": {
-    "ultime_offerte": 168,
+    "ultime_offerte": 230,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
+      230,
       168,
       179,
       187,
@@ -43,16 +44,16 @@
       257,
       242,
       186,
-      182,
-      214
+      182
     ]
   },
   "MichaelPage": {
-    "ultime_offerte": 352,
+    "ultime_offerte": 354,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
+      354,
       352,
       356,
       351,
@@ -91,8 +92,7 @@
       351,
       0,
       0,
-      0,
-      347
+      0
     ]
   },
   "PagePersonnel": {
@@ -102,11 +102,12 @@
     "ultimo_errore": ""
   },
   "Wyser": {
-    "ultime_offerte": 29,
+    "ultime_offerte": 31,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
+      31,
       29,
       29,
       29,
@@ -145,16 +146,16 @@
       37,
       3,
       37,
-      37,
       37
     ]
   },
   "LHH": {
-    "ultime_offerte": 258,
+    "ultime_offerte": 263,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
+      263,
       258,
       258,
       255,
@@ -193,8 +194,7 @@
       272,
       272,
       274,
-      275,
-      274
+      275
     ]
   },
   "GiGroup": {
@@ -212,9 +212,10 @@
   "IQMSelezione": {
     "ultime_offerte": 46,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
+      46,
       46,
       45,
       45,
@@ -253,16 +254,16 @@
       49,
       48,
       48,
-      48,
       48
     ]
   },
   "PRAXI": {
-    "ultime_offerte": 64,
+    "ultime_offerte": 65,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
+      65,
       64,
       65,
       64,
@@ -301,7 +302,6 @@
       69,
       70,
       70,
-      70,
       70
     ]
   },
@@ -313,8 +313,8 @@
   },
   "Hays": {
     "ultime_offerte": 0,
-    "run_a_zero": 113,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "run_a_zero": 114,
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
       0,
@@ -362,7 +362,7 @@
   "ReverseGroup": {
     "ultime_offerte": 19,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
       19,
@@ -375,29 +375,29 @@
       19,
       19,
       19,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      20,
-      20,
-      20,
-      20,
-      20,
-      20,
       19,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
       19,
       19,
       19,
@@ -414,11 +414,12 @@
     "ultimo_errore": ""
   },
   "AziendeDirette": {
-    "ultime_offerte": 281,
+    "ultime_offerte": 283,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
+      283,
       281,
       380,
       378,
@@ -457,16 +458,16 @@
       386,
       345,
       382,
-      384,
-      385
+      384
     ]
   },
   "JobsCh": {
-    "ultime_offerte": 0,
-    "run_a_zero": 2,
-    "ultimo_run": "2026-12-02T08:48:33",
+    "ultime_offerte": 3,
+    "run_a_zero": 0,
+    "ultimo_run": "2026-12-02T12:23:44",
     "ultimo_errore": "",
     "storico_conteggi": [
+      3,
       0,
       0,
       1,
@@ -505,7 +506,6 @@
       0,
       0,
       1,
-      0,
       0
     ]
   }
