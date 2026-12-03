@@ -1,10 +1,11 @@
 {
   "LinkedIn": {
-    "ultime_offerte": 267,
+    "ultime_offerte": 315,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
+      315,
       267,
       222,
       198,
@@ -43,16 +44,16 @@
       312,
       297,
       294,
-      285,
-      278
+      285
     ]
   },
   "MichaelPage": {
     "ultime_offerte": 356,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
+      356,
       356,
       356,
       354,
@@ -91,7 +92,6 @@
       347,
       350,
       348,
-      349,
       349
     ]
   },
@@ -104,9 +104,10 @@
   "Wyser": {
     "ultime_offerte": 30,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
+      30,
       30,
       30,
       30,
@@ -145,16 +146,16 @@
       37,
       37,
       3,
-      38,
-      37
+      38
     ]
   },
   "LHH": {
-    "ultime_offerte": 270,
+    "ultime_offerte": 271,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
+      271,
       270,
       269,
       270,
@@ -193,7 +194,6 @@
       264,
       266,
       267,
-      270,
       270
     ]
   },
@@ -210,11 +210,12 @@
     "ultimo_errore": ""
   },
   "IQMSelezione": {
-    "ultime_offerte": 52,
+    "ultime_offerte": 53,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
+      53,
       52,
       52,
       52,
@@ -232,7 +233,6 @@
       47,
       46,
       46,
-      49,
       49,
       49,
       49,
@@ -260,12 +260,13 @@
   "PRAXI": {
     "ultime_offerte": 64,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
       64,
       64,
       64,
+      64,
       66,
       66,
       65,
@@ -300,7 +301,6 @@
       68,
       68,
       68,
-      69,
       69,
       69
     ]
@@ -313,8 +313,8 @@
   },
   "Hays": {
     "ultime_offerte": 0,
-    "run_a_zero": 119,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "run_a_zero": 120,
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
       0,
@@ -362,7 +362,7 @@
   "ReverseGroup": {
     "ultime_offerte": 19,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
       19,
@@ -381,29 +381,29 @@
       19,
       19,
       19,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      18,
-      20,
-      20,
-      20,
-      20,
-      20,
-      20,
       19,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
       19
     ]
   },
@@ -414,11 +414,12 @@
     "ultimo_errore": ""
   },
   "AziendeDirette": {
-    "ultime_offerte": 287,
+    "ultime_offerte": 290,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
+      290,
       287,
       287,
       283,
@@ -457,16 +458,16 @@
       387,
       388,
       388,
-      384,
       384
     ]
   },
   "JobsCh": {
-    "ultime_offerte": 1,
-    "run_a_zero": 0,
-    "ultimo_run": "2026-12-03T14:51:30",
+    "ultime_offerte": 0,
+    "run_a_zero": 1,
+    "ultimo_run": "2026-12-03T17:07:54",
     "ultimo_errore": "",
     "storico_conteggi": [
+      0,
       1,
       2,
       1,
@@ -505,7 +506,6 @@
       0,
       0,
       1,
-      0,
       0
     ]
   }
