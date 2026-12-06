@@ -158,6 +158,30 @@
     "Federica Doris": {
       "proposto_il": "2026-11-12",
       "portale": "MichaelPage"
+    },
+    "Isabella Uccellini": {
+      "proposto_il": "2026-12-06",
+      "portale": "MichaelPage"
+    },
+    "Iriti Francesca": {
+      "proposto_il": "2026-12-06",
+      "portale": "Wyser"
+    },
+    "Digitale Consulente": {
+      "proposto_il": "2026-12-06",
+      "portale": "LinkedIn"
+    },
+    "Spazio Enel": {
+      "proposto_il": "2026-12-06",
+      "portale": "LinkedIn"
+    },
+    "Funzionale Avanade": {
+      "proposto_il": "2026-12-06",
+      "portale": "LinkedIn"
+    },
+    "Atlassian Consulente": {
+      "proposto_il": "2026-12-06",
+      "portale": "LinkedIn"
     }
   },
   "Manydesigns Srl": {
@@ -3109,5 +3133,25 @@
       "dheeraj@indiatradingsrl.com",
       "dilan@indiatradingsrl.com"
     ]
+  },
+  "Wolf Italia Srl": {
+    "proposta_il": "2026-12-06",
+    "citta": "Milano",
+    "persone": [],
+    "email": []
+  },
+  "Sensitron Srl": {
+    "proposta_il": "2026-12-06",
+    "citta": "Milano",
+    "persone": [],
+    "email": [
+      "sales@sensitron.it"
+    ]
+  },
+  "Norgren Srl": {
+    "proposta_il": "2026-12-06",
+    "citta": "Milano",
+    "persone": [],
+    "email": []
   }
 }
