@@ -1,5 +1,137 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/business-development-manager-at-coolpeople-technology-4498538831",
+    "data_invio": "2026-12-06",
+    "titolo": "Business Development Manager",
+    "azienda": "CoolPeople Technology",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 90,
+    "link": "https://it.linkedin.com/jobs/view/business-development-manager-at-coolpeople-technology-4498538831",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/customer-success-manager-at-ebay-4488945838",
+    "data_invio": "2026-12-06",
+    "titolo": "Customer Success Manager",
+    "azienda": "eBay",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 78,
+    "link": "https://it.linkedin.com/jobs/view/customer-success-manager-at-ebay-4488945838",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/account-executive-at-jet-hr-4498513383",
+    "data_invio": "2026-12-06",
+    "titolo": "Account Executive",
+    "azienda": "Jet HR",
+    "citta": "Genova",
+    "portale": "LinkedIn",
+    "probabilita": 70,
+    "link": "https://it.linkedin.com/jobs/view/account-executive-at-jet-hr-4498513383",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/team-lead-business-development-at-jet-hr-4498188020",
+    "data_invio": "2026-12-06",
+    "titolo": "Team Lead Business Development",
+    "azienda": "Jet HR",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 70,
+    "link": "https://it.linkedin.com/jobs/view/team-lead-business-development-at-jet-hr-4498188020",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-sales-manager-italy-northwest-all-genders-at-holidu-4482750498",
+    "data_invio": "2026-12-06",
+    "titolo": "Senior Sales Manager Italy Northwest (all genders)",
+    "azienda": "Holidu",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 68,
+    "link": "https://it.linkedin.com/jobs/view/senior-sales-manager-italy-northwest-all-genders-at-holidu-4482750498",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://ch.linkedin.com/jobs/view/it-infrastructure-operations-manager-at-philipp-plein-4498800896",
+    "data_invio": "2026-12-06",
+    "titolo": "IT Infrastructure & Operations Manager",
+    "azienda": "PHILIPP PLEIN",
+    "citta": "Ticino",
+    "portale": "LinkedIn",
+    "probabilita": 56,
+    "link": "https://ch.linkedin.com/jobs/view/it-infrastructure-operations-manager-at-philipp-plein-4498800896",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/operations-manager-%E2%80%93-country-lead-at-hines-4453803751",
+    "data_invio": "2026-12-06",
+    "titolo": "Operations Manager – Country Lead",
+    "azienda": "Hines",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/operations-manager-%E2%80%93-country-lead-at-hines-4453803751",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/assistant-store-manager-serravalle-at-karl-lagerfeld-4472566644",
+    "data_invio": "2026-12-06",
+    "titolo": "Assistant Store Manager - Serravalle",
+    "azienda": "KARL LAGERFELD",
+    "citta": "Genova",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/assistant-store-manager-serravalle-at-karl-lagerfeld-4472566644",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/store-manager-brand-development-%E2%80%93-food-at-gi-group-4495473597",
+    "data_invio": "2026-12-06",
+    "titolo": "Store Manager & Brand Development – Food",
+    "azienda": "Gi Group",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/store-manager-brand-development-%E2%80%93-food-at-gi-group-4495473597",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/area-manager-at-ilpra-4496170267",
+    "data_invio": "2026-12-06",
+    "titolo": "Area Manager",
+    "azienda": "ILPRA",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/area-manager-at-ilpra-4496170267",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-director-corporate-affairs-communications-and-policy-advocacy-italy-at-revolution-medicines-4497763107",
+    "data_invio": "2026-12-06",
+    "titolo": "Senior Director, Corporate Affairs, Communications and Policy Advocacy, Italy",
+    "azienda": "Revolution Medicines",
+    "citta": "Remoto",
+    "portale": "LinkedIn",
+    "probabilita": 26,
+    "link": "https://it.linkedin.com/jobs/view/senior-director-corporate-affairs-communications-and-policy-advocacy-italy-at-revolution-medicines-4497763107",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/mainframe-customer-success-specialist-at-bmc-software-4498553619",
+    "data_invio": "2026-12-06",
+    "titolo": "Mainframe Customer Success Specialist",
+    "azienda": "BMC Software",
+    "citta": "Genova",
+    "portale": "LinkedIn",
+    "probabilita": 22,
+    "link": "https://it.linkedin.com/jobs/view/mainframe-customer-success-specialist-at-bmc-software-4498553619",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/data-insight-performance-media-lead-purina-at-nestl%C3%A9-4498835517",
     "data_invio": "2026-12-05",
     "titolo": "Data Insight & Performance Media Lead - Purina",
@@ -4265,138 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 70,
     "link": "https://it.linkedin.com/jobs/view/marketing-manager-twiga-at-lmdv-hospitality-group-4495813335",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/senior-services-sales-manager-at-exclusive-networks-4495814858",
-    "data_invio": "2026-11-28",
-    "titolo": "Senior Services Sales Manager",
-    "azienda": "Exclusive Networks",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 70,
-    "link": "https://it.linkedin.com/jobs/view/senior-services-sales-manager-at-exclusive-networks-4495814858",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/ai-translator-digital-health-manager-at-astrazeneca-4495046099",
-    "data_invio": "2026-11-28",
-    "titolo": "AI Translator & Digital Health Manager",
-    "azienda": "AstraZeneca",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 70,
-    "link": "https://it.linkedin.com/jobs/view/ai-translator-digital-health-manager-at-astrazeneca-4495046099",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/senior-paid-media-specialist-at-aira-4486502832",
-    "data_invio": "2026-11-28",
-    "titolo": "Senior Paid Media Specialist",
-    "azienda": "Aira",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 70,
-    "link": "https://it.linkedin.com/jobs/view/senior-paid-media-specialist-at-aira-4486502832",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/junior-marketing-specialist-fixed-term-at-lely-4487770107",
-    "data_invio": "2026-11-28",
-    "titolo": "Junior Marketing Specialist - Fixed Term",
-    "azienda": "Lely",
-    "citta": "Remoto",
-    "portale": "LinkedIn",
-    "probabilita": 70,
-    "link": "https://it.linkedin.com/jobs/view/junior-marketing-specialist-fixed-term-at-lely-4487770107",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/it-manager-sap-at-polti-group-4495802118",
-    "data_invio": "2026-11-28",
-    "titolo": "IT Manager SAP",
-    "azienda": "Polti Group",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 70,
-    "link": "https://it.linkedin.com/jobs/view/it-manager-sap-at-polti-group-4495802118",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/brand-communication-specialist-at-doubleyou-zucchetti-4495599325",
-    "data_invio": "2026-11-28",
-    "titolo": "Brand Communication Specialist",
-    "azienda": "DoubleYou - Zucchetti",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 70,
-    "link": "https://it.linkedin.com/jobs/view/brand-communication-specialist-at-doubleyou-zucchetti-4495599325",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/senior-sales-account-at-italiaonline-4493896789",
-    "data_invio": "2026-11-28",
-    "titolo": "Senior Sales Account",
-    "azienda": "Italiaonline",
-    "citta": "Genova",
-    "portale": "LinkedIn",
-    "probabilita": 70,
-    "link": "https://it.linkedin.com/jobs/view/senior-sales-account-at-italiaonline-4493896789",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/lead-generation-marketing-specialist-at-manpowergroup-4495094136",
-    "data_invio": "2026-11-28",
-    "titolo": "Lead Generation Marketing Specialist",
-    "azienda": "ManpowerGroup",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 69,
-    "link": "https://it.linkedin.com/jobs/view/lead-generation-marketing-specialist-at-manpowergroup-4495094136",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/responsabile-di-zona-telecomunicazioni-fotovoltaico-at-ermes-gas-power-4495513725",
-    "data_invio": "2026-11-28",
-    "titolo": "Responsabile di Zona  -Telecomunicazioni & Fotovoltaico",
-    "azienda": "Ermes - Gas & Power",
-    "citta": "Genova",
-    "portale": "LinkedIn",
-    "probabilita": 68,
-    "link": "https://it.linkedin.com/jobs/view/responsabile-di-zona-telecomunicazioni-fotovoltaico-at-ermes-gas-power-4495513725",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/amj-telecomunicazioni-fotovoltaico-at-ermes-gas-power-4495594196",
-    "data_invio": "2026-11-28",
-    "titolo": "AMJ -Telecomunicazioni & Fotovoltaico",
-    "azienda": "Ermes - Gas & Power",
-    "citta": "Genova",
-    "portale": "LinkedIn",
-    "probabilita": 68,
-    "link": "https://it.linkedin.com/jobs/view/amj-telecomunicazioni-fotovoltaico-at-ermes-gas-power-4495594196",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://deloittecm.avature.net/en_US/careers/JobDetail/Senior-Associate-Deal-Transformation-Strategy-Operations/10123",
-    "data_invio": "2026-11-28",
-    "titolo": "Senior Associate - Deal Transformation - Strategy & Operations",
-    "azienda": "Deloitte Italia",
-    "citta": "Milano",
-    "portale": "AziendeDirette",
-    "probabilita": 68,
-    "link": "https://deloittecm.avature.net/en_US/careers/JobDetail/Senior-Associate-Deal-Transformation-Strategy-Operations/10123",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/sales-manager-anaerobic-digestion-market-at-kanadevia-inova-4495800166",
-    "data_invio": "2026-11-28",
-    "titolo": "Sales Manager (Anaerobic Digestion Market)",
-    "azienda": "Kanadevia Inova",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 68,
-    "link": "https://it.linkedin.com/jobs/view/sales-manager-anaerobic-digestion-market-at-kanadevia-inova-4495800166",
     "recruiter": ""
   }
 ]
