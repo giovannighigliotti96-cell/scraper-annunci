@@ -40,5 +40,26 @@
     "valutato_da": "euristica",
     "recruiter": "",
     "modello": ""
+  },
+  {
+    "title": "Sales & Origination Manager",
+    "company": "Greentalent",
+    "portal": "LinkedIn",
+    "link": "https://it.linkedin.com/jobs/view/sales-origination-manager-at-greentalent-4498567224",
+    "date": "2026-12-04",
+    "snippet": "",
+    "match_level": "Medio",
+    "match_count": 1,
+    "city": "Milano",
+    "work_mode": "unverified",
+    "fetch_status": "http_error",
+    "probabilita": 55,
+    "motivazione": "Testo dell'annuncio non recuperato: punteggio indicativo, calcolato dal solo titolo. Testo offerta non analizzabile",
+    "testo_completo": "Sales & Origination Manager",
+    "ral": "",
+    "dettaglio_modalita": "",
+    "valutato_da": "euristica",
+    "recruiter": "",
+    "modello": ""
   }
 ]
