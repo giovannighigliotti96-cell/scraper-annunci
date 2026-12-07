@@ -3153,5 +3153,44 @@
     "citta": "Milano",
     "persone": [],
     "email": []
+  },
+  "Microport Scientific Srl": {
+    "proposta_il": "2026-12-07",
+    "citta": "Milano",
+    "persone": [
+      [
+        "Zhaohua Chang",
+        "Founder"
+      ]
+    ],
+    "email": []
+  },
+  "Ista Italia Srl": {
+    "proposta_il": "2026-12-07",
+    "citta": "Milano",
+    "persone": [
+      [
+        "Progress Report",
+        "CEO"
+      ],
+      [
+        "Sustainability Strategy Key",
+        "CEO"
+      ]
+    ],
+    "email": [
+      "jens.teschke@ista.com"
+    ]
+  },
+  "Carte Dozio Srl": {
+    "proposta_il": "2026-12-07",
+    "citta": "Milano",
+    "persone": [
+      [
+        "Guerra Mondiale",
+        "fondatore"
+      ]
+    ],
+    "email": []
   }
 }
