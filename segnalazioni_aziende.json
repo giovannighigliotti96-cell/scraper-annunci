@@ -1,4 +1,17 @@
 {
-  "offerte": [],
+  "offerte": [
+    {
+      "titolo": "PEOPLE. POWER. PARTNERSHIP.",
+      "link": "https://www.harting.com/it-IT/people-power-partnership",
+      "azienda": "Harting Srl",
+      "citta": "Milano"
+    },
+    {
+      "titolo": "Condizioni di vendita",
+      "link": "https://www.harting.com/it-IT/people-power-partnership",
+      "azienda": "Harting Srl",
+      "citta": "Milano"
+    }
+  ],
   "autocandidature": []
 }
