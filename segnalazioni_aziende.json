@@ -13,5 +13,11 @@
       "citta": "Milano"
     }
   ],
-  "autocandidature": []
+  "autocandidature": [
+    {
+      "azienda": "White Lab Srl",
+      "citta": "Milano",
+      "link": "https://careers.whitelab.it/"
+    }
+  ]
 }
