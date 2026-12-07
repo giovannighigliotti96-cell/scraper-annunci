@@ -1,23 +1,4 @@
 {
-  "offerte": [
-    {
-      "titolo": "PEOPLE. POWER. PARTNERSHIP.",
-      "link": "https://www.harting.com/it-IT/people-power-partnership",
-      "azienda": "Harting Srl",
-      "citta": "Milano"
-    },
-    {
-      "titolo": "Condizioni di vendita",
-      "link": "https://www.harting.com/it-IT/people-power-partnership",
-      "azienda": "Harting Srl",
-      "citta": "Milano"
-    }
-  ],
-  "autocandidature": [
-    {
-      "azienda": "White Lab Srl",
-      "citta": "Milano",
-      "link": "https://careers.whitelab.it/"
-    }
-  ]
+  "offerte": [],
+  "autocandidature": []
 }
