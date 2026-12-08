@@ -18,7 +18,7 @@ from scraper import (
     CITIES, load_viste, save_viste, load_giornaliere,
     save_giornaliere, filtra_offerte_per_citta,
     dedup_offerte, aggiorna_stato_portali, arricchisci_offerte_con_llm,
-    invia_alert_immediato, accumula_segnalazioni_aziende
+    invia_alert_immediato, accumula_segnalazioni_aziende, recupera_testi_mancanti
 )
 from state_io import atomic_write_json
 
@@ -108,6 +108,8 @@ if __name__ == "__main__":
     print(f"Valutazione semantica di {len(nuove_offerte)} offerte...")
     # Il valore di ritorno e' la lista FILTRATA: arricchisci_offerte_con_llm
     # scarta le offerte che, lette dall'LLM, restano sotto la soglia minima.
+    # Secondo giro, lento, per le offerte rimaste senza testo (08/12/2026): senza testo non si possono giudicare.
+    recupera_testi_mancanti(nuove_offerte)
     nuove_offerte = arricchisci_offerte_con_llm(nuove_offerte)
 
     # Alert immediato per le offerte ad alta affinita': il valore sta nel

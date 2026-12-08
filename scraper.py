@@ -834,7 +834,10 @@ def _attendi_slot_gemini():
 # 25 minuti su una chiamata che non rispondeva, e il riepilogo non e' partito.
 # Una valutazione non vale il blocco dell'email: scaduto il tempo l'offerta
 # tiene il punteggio euristico e il flusso prosegue.
-GEMINI_TIMEOUT_MS = 45_000
+# 08/12/2026: da 45 a 120 secondi. Gemini e' la riserva degli annunci lunghi che Groq rifiuta (HTTP 413, testo intero piu' CV oltre gli
+# 8.000 token al minuto del piano gratuito): con 45 s andava in timeout proprio su quelli (44% della coda non valutata in settimana).
+# Resta sotto LIMITE_CHIAMATA_LLM_S, che protegge comunque il run.
+GEMINI_TIMEOUT_MS = 120_000
 
 
 def _get_gemini_client():
@@ -1636,6 +1639,33 @@ def _recupera_testo_annuncio(job):
     return f"{job.snippet} {BeautifulSoup(html, 'html.parser').get_text(' ', strip=True)}".strip()
 
 
+def recupera_testi_mancanti(offerte, pausa=3, massimo=40):
+    """Secondo giro, lento e una pagina alla volta, per le offerte rimaste senza testo (08/12/2026). Durante lo scraping i download sono in
+    parallelo dentro un tetto di tempo, e LinkedIn ne rifiuta una parte: l'8-15% delle offerte arrivava col solo titolo e non si poteva
+    giudicare. Per LinkedIn si chiede l'endpoint guest dell'offerta (descrizione intera), per gli altri la pagina. Ritorna quante recuperate."""
+    da_fare = [j for j in offerte if len((j.testo_completo or "").strip()) < MIN_CARATTERI_TESTO and j.link and _url_is_safe_to_fetch(j.link)]
+    recuperate = 0
+    for j in da_fare[:massimo]:
+        id_li = _id_offerta_linkedin(j.link)
+        url = f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{id_li}" if id_li else j.link
+        try:
+            r = _safe_get(url, headers={"User-Agent": USER_AGENT_CHROME}, timeout=15)
+            if r.status_code == 200 and len(r.text or "") > 500:
+                testo = BeautifulSoup(r.text, "html.parser").get_text(" ", strip=True)
+                if len(testo) >= MIN_CARATTERI_TESTO:
+                    j.testo_completo = f"{j.testo_completo or ''} {testo}".strip()
+                    j.fetch_status = "ok"
+                    j.work_mode = j.work_mode if j.work_mode not in ("", "unverified") else detect_work_mode(testo.lower())
+                    recuperate += 1
+        except Exception as e:
+            logging.warning(f"Secondo giro testo fallito per {j.link}: {type(e).__name__}")
+        if pausa:
+            time.sleep(pausa)
+    if da_fare:
+        logging.warning(f"Secondo giro testi: recuperati {recuperate} su {min(len(da_fare), massimo)} annunci senza testo ({len(da_fare)} in tutto).")
+    return recuperate
+
+
 def prefetch_pagine(urls, operai=PREFETCH_OPERAI):
     """Scarica in parallelo le pagine indicate e le mette in cache.
 
@@ -2056,6 +2086,10 @@ SEARCH_KEYWORDS = [
     "E-commerce Manager",
     "Chief Marketing Officer",
     "Responsabile Marketing",
+    # 08/12/2026: le PMI e le scale-up italiane (il contesto dove Giovanni ha avuto piu' colloqui) scrivono gli annunci in italiano.
+    "Responsabile E-commerce",
+    "Responsabile Marketing Digitale",
+    "Responsabile CRM",
     # 13/11/2026 (richiesta di Giovanni, dopo il caso del «Country Marketing Manager Italy»
     # perso): query larghe per prendere TUTTE le offerte digital e le figure vicine.
     "Digital",
@@ -4065,6 +4099,16 @@ class AdamiScraper(BaseScraper):
         return jobs
 
 
+def _pagina_testo_lhh(job):
+    """Pagina da cui leggere il testo di un annuncio LHH. 08/12/2026: il link applyUri (myportal.lhh.com) e' una pagina che si costruisce nel
+    browser e da qui rendeva solo il titolo (tutti gli annunci LHH finivano senza testo); la pagina pubblica jobDescriptionUrl su www.lhh.com
+    contiene la descrizione intera (JobPosting). Il LINK dell'offerta resta applyUri, cosi' le offerte gia' viste restano viste."""
+    u = job.get("jobDescriptionUrl") or ""
+    if u.startswith("https://www.lhh.com/"):
+        return u
+    return job.get("applyUri") or f"https://www.lhh.com/it-it/cerca-lavoro/job-description/?id={job.get('jobId')}"
+
+
 class LhhScraper(BaseScraper):
     """LHH (Lee Hecht Harrison) — API nascosta POST /api/data/jobs/summarized.
     Il filtro server jobLocation+radius NON funziona: verificato dal vivo che
@@ -4147,8 +4191,7 @@ class LhhScraper(BaseScraper):
                     # scarica nulla, quindi prefetcharli sarebbe lavoro buttato — e
                     # peggio, annullerebbe il risparmio che quel filtro gia' dava.
                     prefetch_pagine([
-                        (j.get("applyUri")
-                         or f"https://www.lhh.com/it-it/cerca-lavoro/job-description/?id={j.get('jobId')}")
+                        _pagina_testo_lhh(j)
                         for j in jobs_data
                         if is_valid_job_title(_safe_str(j, "jobTitle"))
                         and (j.get("applyUri") or j.get("jobId"))
@@ -4173,7 +4216,7 @@ class LhhScraper(BaseScraper):
                             citta_reale = citta_lookup.get(_safe_str(job, "cityName").lower().strip(), "Italia")
                             date = job.get("postedDate", "")
                             desc = job.get("description", "") or ""
-                            match_level, match_count, work_mode, fetch_status, probabilita, motivazione, testo_completo = calcola_punteggio_e_modalita(link, desc, data_annuncio=date, portale=self.portal_name)
+                            match_level, match_count, work_mode, fetch_status, probabilita, motivazione, testo_completo = calcola_punteggio_e_modalita(_pagina_testo_lhh(job), desc, data_annuncio=date, portale=self.portal_name)
                             if job.get("isRemote") and work_mode == "unverified":
                                 work_mode = "da remoto"
                             jobs.append(ScrapedJob(
@@ -4759,8 +4802,9 @@ def offerta_sotto_soglia(job) -> bool:
 # SUBITO, senza aspettare il riepilogo serale. Alta di proposito: due o tre
 # avvisi al giorno restano un segnale, dieci diventano rumore. Abbassata da 85
 # a 80 il 17/09/2026 su richiesta di Giovanni: le tre offerte a cui si e'
-# candidato quel giorno stavano a 78-82, sotto la vecchia soglia.
-SOGLIA_ALERT_IMMEDIATO = 80
+# candidato quel giorno stavano a 78-82, sotto la vecchia soglia. Abbassata a 70 l'08/12/2026: con le regole nuove passano solo
+# ruoli Digital e Marketing, quindi un 70 e' gia' una candidatura da fare, e candidarsi il giorno stesso conta ("tra i primi 25").
+SOGLIA_ALERT_IMMEDIATO = 70
 
 
 def invia_alert_immediato(offerte):
@@ -5561,6 +5605,7 @@ def esegui_scraping_job(orario_label):
     # arricchisci_offerte_con_llm ora RITORNA la lista filtrata (scarta le offerte
     # sotto la soglia di punteggio), quindi il valore di ritorno va usato.
     cronometro.segna("dedup")
+    recupera_testi_mancanti(nuove_offerte)          # secondo giro per chi e' rimasto senza testo (08/12/2026)
     nuove_offerte = arricchisci_offerte_con_llm(
         nuove_offerte, scadenza=time.monotonic() + BUDGET_VALUTAZIONE_SCRAPING_S)
     cronometro.segna("valutazione LLM")
