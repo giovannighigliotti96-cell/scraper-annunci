@@ -3192,5 +3192,38 @@
       ]
     ],
     "email": []
+  },
+  "Osama Spa": {
+    "proposta_il": "2026-12-08",
+    "citta": "Milano",
+    "persone": [],
+    "email": [
+      "info@osama.com"
+    ]
+  },
+  "Calzaturificio Arkte Srl": {
+    "proposta_il": "2026-12-08",
+    "citta": "Milano",
+    "persone": [],
+    "email": []
+  },
+  "Effik Italia Spa": {
+    "proposta_il": "2026-12-08",
+    "citta": "Milano",
+    "persone": [
+      [
+        "Luca Pisanello",
+        "Amministratore Delegato"
+      ],
+      [
+        "Luca Ardolino",
+        "Amministratore Delegato"
+      ],
+      [
+        "Vendite Gianvito",
+        "Direttore Marketing"
+      ]
+    ],
+    "email": []
   }
 }
