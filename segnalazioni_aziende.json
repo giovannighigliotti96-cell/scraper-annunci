@@ -1,10 +1,4 @@
 {
   "offerte": [],
-  "autocandidature": [
-    {
-      "azienda": "Harting Srl",
-      "citta": "Milano",
-      "link": "https://www.harting.com/it-IT/people-power-partnership"
-    }
-  ]
+  "autocandidature": []
 }
