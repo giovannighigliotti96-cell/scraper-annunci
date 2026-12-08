@@ -50,6 +50,17 @@ class TestPromptCuoreDelRuolo(unittest.TestCase):
             if os.path.exists(f):
                 self.assertRegex(open(f, encoding="utf-8").read(), r"Altro \(il cuore.*massimo 45", nome)
 
+    def test_la_consulenza_la_decide_il_contenuto_letto_nel_testo(self):
+        """08/12/2026, Giovanni: «facciamo passare la consulenza ma va letto il testo» (caso JAKALA: consulenza CRM, secondo colloquio)."""
+        p = S._MATCH_LLM_SYSTEM_TEMPLATE
+        riga_altro = next(r for r in p.splitlines() if r.startswith("- Altro:"))
+        self.assertNotIn("consulenza", riga_altro)
+        self.assertRegex(p, r"- Consulenza.*CONTENUTO del lavoro.*letto nel testo.*Digital o Marketing.*Altro")
+        for nome in ("PROMPT_VALUTAZIONE_1745.md", "PROMPT_VALUTAZIONE_BLOCCO.md"):
+            f = os.path.join(QUI, "ats_diretto", nome)
+            if os.path.exists(f):
+                self.assertIn("La consulenza (societa' di consulenza, agenzie, advisory) la decide il CONTENUTO", open(f, encoding="utf-8").read(), nome)
+
     def test_la_vecchia_scappatoia_del_marketing_non_c_e_piu(self):
         self.assertNotIn("vendita senza componente digitale o di marketing", S._MATCH_LLM_SYSTEM_TEMPLATE)
 
