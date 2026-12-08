@@ -105,6 +105,13 @@ class TestSezioneSenzaTesto(unittest.TestCase):
         self.assertEqual([j.title for j in con], ["Digital Marketing Manager"])
         self.assertEqual([j.title for j in senza], ["Outside Sales Representative"])
 
+    def test_il_testo_troppo_scarno_per_il_modello_va_nella_sezione(self):
+        for m in ("L'annuncio è troppo scarno per valutarlo: restano due righe", "Annuncio troppo scarno per valutarlo"):
+            j = offerta("SEO Specialist", "x" * 900, prob=50)
+            j.motivazione = m
+            con, senza = S.separa_senza_testo([j])
+            self.assertEqual((con, [x.title for x in senza]), ([], ["SEO Specialist"]), m)
+
     def test_al_massimo_dieci_le_piu_recenti(self):
         vuote = [offerta(f"Ruolo {i}", "", data=f"2026-11-{10 + i:02d}") for i in range(14)]
         _, senza = S.separa_senza_testo(vuote)
@@ -129,6 +136,34 @@ class TestSezioneSenzaTesto(unittest.TestCase):
         args = ([buona], {"Milano": [buona]}, {}, [], [], {}, {}, {"offerte": [], "autocandidature": []})
         self.assertEqual(S._corpo_testo(*args), S._corpo_testo(*args, senza_testo=[]))
         self.assertNotIn("Senza descrizione", S._corpo_html(*args, "08/12/2026"))
+
+
+class TestTettoPerCuore(unittest.TestCase):
+    """Prova del 9 dell'08/12: su 351 offerte il modello ha dato 50 a due «Altro» (consulenze PwC). La regola non si affida solo al modello:
+    se la motivazione dichiara Vendita o Altro, il punteggio si ferma a 45, sotto la soglia di 50."""
+
+    def test_vendita_e_altro_si_fermano_a_45(self):
+        for m in ("Vendita: quota sui clienti enterprise.", "Altro: consulenza advisory.", "  vendita/consulenza: origination", "Altro (operations): turni"):
+            self.assertEqual(S.limita_per_cuore(70, m), 45, m)
+
+    def test_digital_e_marketing_restano(self):
+        for m in ("Digital: traffico e-commerce.", "Marketing: brand B2B.", "Marketing/strategia commerciale: sconti", "Doppione: stessa offerta"):
+            self.assertEqual(S.limita_per_cuore(70, m), 70, m)
+
+    def test_sotto_45_non_cambia(self):
+        self.assertEqual(S.limita_per_cuore(30, "Vendita: quota"), 30)
+
+    def test_vale_per_la_risposta_dei_modelli(self):
+        r = S._leggi_valutazione({"probabilita": 72, "motivazione": "Altro: customer success su clienti SaaS.", "modalita": "ibrido"})
+        self.assertEqual(r[0], 45)
+
+    def test_vale_per_la_valutazione_serale_di_claude(self):
+        import coda_ats as C
+        coda = [{"title": "Customer Success Manager", "company": "X", "city": "Milano", "link": "https://es.it/jobs/1", "portal": "LinkedIn"}]
+        nuova, rimosse, _ = C.applica_valutazioni(coda, {S.get_job_id("https://es.it/jobs/1"): {"p": 70, "m": "Altro: customer success."}})
+        self.assertEqual((nuova, [p for _, p in rimosse]), ([], [45]))
+        voce = C.voce_coda({"titolo": "AE", "azienda": "X", "link": "https://es.it/2", "citta": "Milano"}, {"p": 80, "m": "Vendita: quota."})
+        self.assertEqual(voce["probabilita"], 45)
 
 
 class TestNonValutateTrattenute(unittest.TestCase):

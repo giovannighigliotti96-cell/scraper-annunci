@@ -505,6 +505,18 @@ _MODALITA_AMMESSE = {"ibrido", "in sede", "da remoto"}
 # Test: test_nessun_limite_testo.py.
 
 
+# Il prompt chiede al modello di cominciare la motivazione col cuore del ruolo. Se dichiara Vendita o Altro il punteggio non supera 45,
+# sotto la soglia di 50, qualunque numero abbia scritto: nella prova dell'08/12 (351 offerte) due «Altro» erano a 50.
+TETTO_VENDITA_ALTRO = 45
+_RE_CUORE_ESCLUSO = re.compile(r"\s*(?:vendita|altro)\b", re.IGNORECASE)
+
+
+def limita_per_cuore(probabilita: int, motivazione: str) -> int:
+    if _RE_CUORE_ESCLUSO.match(motivazione or ""):
+        return min(probabilita, TETTO_VENDITA_ALTRO)
+    return probabilita
+
+
 def _leggi_valutazione(dati: dict) -> tuple:
     """Normalizza la risposta JSON di un fornitore in
     (probabilita, motivazione, modalita, dettaglio_modalita, ral).
@@ -516,6 +528,7 @@ def _leggi_valutazione(dati: dict) -> tuple:
     parte dello schema non fa perdere il punteggio."""
     probabilita = max(0, min(100, int(dati["probabilita"])))
     motivazione = str(dati["motivazione"]).strip()
+    probabilita = limita_per_cuore(probabilita, motivazione)
     modalita = str(dati.get("modalita", "")).strip().lower()
     if modalita not in _MODALITA_AMMESSE:
         modalita = ""
@@ -4334,6 +4347,7 @@ def chi_ha_valutato(job) -> str:
 # fondo alla mail, in una sezione a parte senza punteggio: si vedono (nessuno scarto dal titolo) ma non si confondono con le valutate.
 MIN_CARATTERI_TESTO = 200
 MAX_SENZA_TESTO = 10
+_RE_TROPPO_SCARNO = re.compile(r"\s*(?:l'|l’)?annuncio\s+(?:e'\s+|è\s+)?troppo scarno", re.IGNORECASE)
 
 
 def separa_senza_testo(offerte, limite=MAX_SENZA_TESTO):
@@ -4341,7 +4355,8 @@ def separa_senza_testo(offerte, limite=MAX_SENZA_TESTO):
     con, senza = [], []
     for job in offerte:
         testo = (job.testo_completo or job.snippet or "").strip()
-        (senza if len(testo) < MIN_CARATTERI_TESTO else con).append(job)
+        scarno = bool(_RE_TROPPO_SCARNO.match(job.motivazione or ""))      # il modello stesso dice che non c'e' abbastanza testo per giudicare
+        (senza if len(testo) < MIN_CARATTERI_TESTO or scarno else con).append(job)
     senza.sort(key=lambda j: j.date or "", reverse=True)
     return con, (senza if limite is None else senza[:limite])
 
