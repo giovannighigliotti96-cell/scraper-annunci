@@ -3248,5 +3248,32 @@
     "citta": "Milano",
     "persone": [],
     "email": []
+  },
+  "Agenzia Lombarda Rappresentanze E Depositi Srl": {
+    "proposta_il": "2026-12-08",
+    "citta": "Milano",
+    "persone": [],
+    "email": [
+      "info@agenzialombarda.com"
+    ]
+  },
+  "Cizeta Medicali Spa Piu' Brevemente Denominata Czm Ovve Ro Cizeta": {
+    "proposta_il": "2026-12-08",
+    "citta": "Milano",
+    "persone": [
+      [
+        "Associazione Europea",
+        "fondatore"
+      ]
+    ],
+    "email": [
+      "info@cizetamedicali.com"
+    ]
+  },
+  "Eurogroup Laminations Spa": {
+    "proposta_il": "2026-12-08",
+    "citta": "Milano",
+    "persone": [],
+    "email": []
   }
 }
