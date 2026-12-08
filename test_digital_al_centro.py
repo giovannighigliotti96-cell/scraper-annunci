@@ -131,6 +131,40 @@ class TestSezioneSenzaTesto(unittest.TestCase):
         self.assertNotIn("Senza descrizione", S._corpo_html(*args, "08/12/2026"))
 
 
+class TestNonValutateTrattenute(unittest.TestCase):
+    """08/12/2026, decisione di Giovanni: un'offerta che nessun modello ha valutato (punteggio a parole chiave) non arriva: resta in coda per
+    Claude della sera dopo. Quelle senza testo arrivano comunque, nella loro sezione."""
+
+    def _gira(self, offerte):
+        from unittest import mock
+        inviate, salvate = [], []
+        with mock.patch.object(S, "load_giornaliere", return_value=[j.to_dict() for j in offerte]), \
+             mock.patch.object(S, "arricchisci_offerte_con_llm", side_effect=lambda o, scadenza=None: o), \
+             mock.patch.object(S, "invia_email", side_effect=lambda o: inviate.extend(o) or True), \
+             mock.patch.object(S, "save_giornaliere", side_effect=lambda d: salvate.extend(d)):
+            S.invia_email_job()
+        return [j.title for j in inviate], [d["title"] for d in salvate]
+
+    def test_l_euristica_con_testo_resta_in_coda(self):
+        valutata = offerta("Digital Marketing Manager", "x" * 900)
+        euristica = offerta("National Account Manager", "y" * 900)
+        euristica.valutato_da = "euristica"
+        vuota = offerta("Outside Sales", "")
+        vuota.valutato_da = "euristica"
+        inviate, in_coda = self._gira([valutata, euristica, vuota])
+        self.assertEqual(sorted(inviate), ["Digital Marketing Manager", "Outside Sales"])
+        self.assertEqual(in_coda, ["National Account Manager"])
+
+    def test_tutte_valutate_la_coda_si_svuota(self):
+        inviate, in_coda = self._gira([offerta("Digital Marketing Manager", "x" * 900)])
+        self.assertEqual((inviate, in_coda), (["Digital Marketing Manager"], []))
+
+    def test_il_workflow_non_toglie_dalla_coda_le_trattenute(self):
+        wf = open(os.path.join(QUI, ".github", "workflows", "email.yml"), encoding="utf-8").read()
+        self.assertIn("cp offerte_giornaliere.json /tmp/trattenute.json", wf)
+        self.assertIn("/tmp/trattenute.json", wf[wf.index("link_inviati"):])
+
+
 class TestConsegnaSenzaCandidatiAts(unittest.TestCase):
     """01 e 02/12/2026: il giro ATS si e' interrotto (PC), mancava candidati.json e la consegna buttava via anche la valutazione di Claude sui portali."""
 

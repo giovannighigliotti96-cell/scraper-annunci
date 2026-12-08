@@ -130,6 +130,9 @@ jobs:
           # riuscito: si conserva quella verita' locale, che il reset --hard
           # sotto sostituirebbe con la versione remota ancora piena.
           cp segnalazioni_aziende.json /tmp/segnalazioni_after.json 2>/dev/null || echo '{"offerte":[],"autocandidature":[]}' > /tmp/segnalazioni_after.json
+          # 08/12/2026: le offerte che nessun modello ha valutato restano in coda (invia_email_job le riscrive in
+          # offerte_giornaliere.json): vanno escluse dalle "inviate", altrimenti il merge le toglierebbe dalla coda remota.
+          cp offerte_giornaliere.json /tmp/trattenute.json 2>/dev/null || echo '[]' > /tmp/trattenute.json
 
           for i in 1 2 3; do
             # Aggiorna al commit più recente del remoto (uno scraping concorrente
@@ -164,6 +167,7 @@ jobs:
           # concorrente con link altrettanto vuoto/mancante verrebbe rimossa per
           # errore, anche se non è mai stata inviata.
           link_inviati = {j.get('link') for j in inviate if j.get('link')}
+          link_inviati -= {j.get('link') for j in load('/tmp/trattenute.json', []) if j.get('link')}
 
           remote_gior = load('offerte_giornaliere.json', [])
           rimanenti = [j for j in remote_gior if j.get('link') not in link_inviati]

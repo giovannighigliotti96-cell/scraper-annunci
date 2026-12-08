@@ -5594,13 +5594,25 @@ def invia_email_job():
         offerte_da_inviare = gia_valutate + arricchisci_offerte_con_llm(
             da_rivalutare, scadenza=time.monotonic() + BUDGET_VALUTAZIONE_EMAIL_S)
 
+    # 08/12/2026, decisione di Giovanni: un'offerta CON testo che nessun modello ha valutato (resta il punteggio a parole chiave, che non
+    # distingue la vendita pura) non arriva: resta in coda e la valuta Claude la sera dopo (valutazione delle 17:40). Il 05/12 per questa
+    # via erano arrivate 99 offerte di vendita pura. Quelle senza testo arrivano comunque, nella loro sezione (separa_senza_testo).
+    con_testo, _ = separa_senza_testo(offerte_da_inviare, limite=None)
+    trattenute = [j for j in con_testo if j.valutato_da != "llm"]
+    if trattenute:
+        print(f"Trattenute in coda {len(trattenute)} offerte che nessun modello ha valutato: arriveranno dopo la valutazione di Claude.")
+        offerte_da_inviare = [j for j in offerte_da_inviare if all(j is not t for t in trattenute)]
+
     success = invia_email(offerte_da_inviare)
 
     if success:
         msg_log = f"[EMAIL 18:00] Email inviata con successo: {len(offerte_da_inviare)} offerte totali del giorno"
         logging.info(msg_log)
         print(msg_log)
-        clear_giornaliere()
+        if trattenute:
+            save_giornaliere([j.to_dict() for j in trattenute])     # il workflow le copia in /tmp/trattenute.json e non le toglie dalla coda remota
+        else:
+            clear_giornaliere()
     else:
         msg_err = f"[EMAIL 18:00] ERRORE: invio email fallito dopo tutti i tentativi. Le offerte restano in giornaliere.json."
         logging.error(msg_err)
