@@ -3225,5 +3225,28 @@
       ]
     ],
     "email": []
+  },
+  "Disproquima Italia Srl": {
+    "proposta_il": "2026-12-08",
+    "citta": "Milano",
+    "persone": [],
+    "email": [
+      "algeria@disproquima.com",
+      "brasil@disproquima.com",
+      "china@disproquima.com",
+      "egypt@disproquima.com"
+    ]
+  },
+  "Hamamatsu Photonics Italia Srl": {
+    "proposta_il": "2026-12-08",
+    "citta": "Milano",
+    "persone": [],
+    "email": []
+  },
+  "Eurotis Srl": {
+    "proposta_il": "2026-12-08",
+    "citta": "Milano",
+    "persone": [],
+    "email": []
   }
 }
