@@ -41,6 +41,15 @@ class TestPromptCuoreDelRuolo(unittest.TestCase):
         self.assertIn("SaaS", p)
         self.assertIn("Agency Sales", p)
 
+    def test_gli_altri_ruoli_restano_sotto_45(self):
+        """08/12/2026: «solo digital, digital+marketing, solo marketing o digital+sales, ma non altro e non sales pura»."""
+        p = S._MATCH_LLM_SYSTEM_TEMPLATE
+        self.assertRegex(p, r"- Altro:.*operations.*customer success.*Il massimo è 45")
+        for nome in ("PROMPT_VALUTAZIONE_1745.md", "PROMPT_VALUTAZIONE_BLOCCO.md"):
+            f = os.path.join(QUI, "ats_diretto", nome)
+            if os.path.exists(f):
+                self.assertRegex(open(f, encoding="utf-8").read(), r"Altro \(il cuore.*massimo 45", nome)
+
     def test_la_vecchia_scappatoia_del_marketing_non_c_e_piu(self):
         self.assertNotIn("vendita senza componente digitale o di marketing", S._MATCH_LLM_SYSTEM_TEMPLATE)
 
