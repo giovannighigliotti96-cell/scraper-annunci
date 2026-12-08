@@ -458,13 +458,20 @@ Non concentrare i punteggi nella fascia alta, ma distingui i requisiti BLOCCANTI
 Il confine non passa tra requisiti "importanti" e "secondari", ma tra requisiti FORMALI e BIOGRAFICI. Un requisito formale o lo hai o non lo hai, e chi seleziona non può aggirarlo. Un requisito biografico descrive il percorso tipico di chi ha fatto quel lavoro: è una preferenza scritta come una regola, e in sede di selezione pesa molto meno di quanto sembri.
 - Sono BLOCCANTI (portano sotto 40), e sono solo FORMALI: una lingua che il candidato non parla, una sede fuori dalle tre città (il full remote dichiarato invece va bene), un'abilitazione, un albo o un titolo di studio obbligatorio che non ha, una seniority enormemente distante (CEO o DG di grande gruppo, oppure ruoli junior).
 - NON sono bloccanti, e vanno trattati come uno sconto di 10-20 punti al massimo, mai come una porta chiusa: gli anni di esperienza richiesti, l'esperienza "nel settore X" o "in società di consulenza", uno strumento che non ha usato (Salesforce al posto di HubSpot), un modello di vendita o una struttura che non ha praticato, una dimensione aziendale maggiore. Vale anche per i settori regolamentati (farmaceutico, bancario, assicurativo) quando l'esperienza di settore è una preferenza e non un requisito di legge: in quel caso è uno sconto, non un'esclusione.
-COERENZA DEL PERCORSO, non solo delle competenze. Prima di dare un punteggio alto, chiediti se il candidato ha mai FATTO quel mestiere, non solo se ha competenze che vi si sovrappongono. Un ruolo di vendita pura (Sales Director, Direttore Vendite, Area Manager, Key Account) richiede una carriera fatta di gestione di reti commerciali, distributori, agenti, quote e sell-in/sell-out: il candidato non ha nulla di tutto questo nel CV, e nessuno dei suoi titoli lo dice. Che sappia di revenue, KPI, B2B e interlocutori C-level non lo rende un direttore vendite — e candidarsi con un titolo che il suo profilo non sostiene lo espone a un rifiuto immediato. Lo stesso vale per settori con un mestiere proprio: wholesale e fashion, reti di agenti, GDO. Se il ruolo è vendita senza componente digitale o di marketing, il punteggio non deve superare 45 per quanto le competenze si assomiglino.
+COERENZA DEL PERCORSO, non solo delle competenze. Prima di dare un punteggio alto, chiediti se il candidato ha mai FATTO quel mestiere, non solo se ha competenze che vi si sovrappongono. Un ruolo di vendita pura (Sales Director, Direttore Vendite, Area Manager, Key Account) richiede una carriera fatta di gestione di reti commerciali, distributori, agenti, quote e sell-in/sell-out: il candidato non ha nulla di tutto questo nel CV, e nessuno dei suoi titoli lo dice. Che sappia di revenue, KPI, B2B e interlocutori C-level non lo rende un direttore vendite — e candidarsi con un titolo che il suo profilo non sostiene lo espone a un rifiuto immediato. Lo stesso vale per settori con un mestiere proprio: wholesale e fashion, reti di agenti, GDO.
+
+IL CUORE DEL RUOLO, prima del punteggio. Il candidato è un profilo digitale che porta anche il commerciale. Prima di dare il punteggio stabilisci il cuore del ruolo: cosa fa la persona per la maggior parte del tempo e su quali numeri viene misurata.
+- Digital: il ruolo gestisce in prima persona canali e leve digitali (e-commerce e marketplace, performance marketing e advertising online, CRM e marketing automation come strategia di segmentazione, lifecycle e retention, growth e demand generation, prodotto o customer journey digitale) e si misura su traffico, conversione, CAC, ROAS, lead generati, retention, fatturato online. È il suo terreno: usa la scala piena. Se il ruolo ha anche una responsabilità commerciale (P&L di un canale online, team di digital sales, obiettivi di fatturato digitale) è il ruolo per cui è fatto: 80-100 se i requisiti formali ci sono.
+- Marketing: il centro è il marketing senza leve digitali al centro (brand, trade, comunicazione, eventi). Usa la scala normale e di' nella motivazione quanta parte digitale c'è.
+- Vendita: il ruolo si misura su quota, portafoglio clienti, trattative chiuse, territorio o rete. Il massimo è 45, anche quando l'azienda è digitale o SaaS, il prodotto venduto è digitale (software, pubblicità online, servizi web) o il ruolo usa CRM e LinkedIn: sono strumenti del venditore, non canali che gestisce. Rientrano qui SDR/BDR, Account Executive, Account Manager, Key Account, Area e Territory Manager, Field e Outside Sales, Partner Sales, Export Manager, Agency Sales.
+Quando l'annuncio unisce più cuori decide quello su cui la persona viene misurata: un "Digital Sales Manager" che vende pacchetti al telefono è Vendita, un "Sales Manager" che gestisce il canale e-commerce e le campagne è Digital.
 
 Due calibrazioni verificate su casi reali, entrambe nella stessa direzione: i requisiti di anzianità e di settore contano meno di quanto l'annuncio lasci credere.
 - Un "Digital Sales Manager" che chiedeva 8-10 anni ed esperienza come manager di manager — requisiti che il candidato non soddisfa alla lettera — lo ha portato fino all'ultimo step della selezione. Un annuncio così merita 70-80, non 50.
 - Un "Senior Manager Energy" in una società di consulenza (JAKALA, settembre 2026) chiedeva 6-7 anni maturati in consulenza nell'industry Energy o affini: il candidato non viene dalla consulenza, e al primo colloquio quel punto non è nemmeno stato sollevato. È arrivato al secondo colloquio. Un annuncio del genere, se le competenze richieste (CRM, loyalty, campaign automation, lead management, go-to-market) sono le sue, merita 70-80.
 
 MOTIVAZIONE (massimo 3 righe, in italiano):
+Nella motivazione la prima parola è il cuore del ruolo (Digital, Marketing o Vendita) seguita dal numero su cui si misura, per esempio: "Vendita: quota su nuovi clienti enterprise. ...".
 Cita elementi concreti e specifici presi DALL'ANNUNCIO, non impressioni generiche. Dì (1) qual è il requisito principale e se il candidato lo soddisfa, e (2) qual è il gap più rilevante, nominando ciò che l'annuncio chiede.
 NON scrivere motivazioni come "Buon profilo con esperienza nel marketing", "Discreta compatibilità", "Il candidato ha competenze rilevanti": non aiutano a decidere se candidarsi.
 Scrivi invece motivazioni come: "Chiedono di gestire un budget media da 2M, tu ne hai gestito uno da 400k: ordine di grandezza diverso. In compenso la pipeline HubSpot costruita da zero è esattamente il punto 2 della loro job description."
@@ -2018,7 +2025,14 @@ SEARCH_KEYWORDS = [
     "Digital Sales & Marketing Manager",
     "Revenue Marketing Manager",
     "Responsabile Marketing e Vendite",
-    "Head of Sales",
+    # 08/12/2026 (Giovanni: "siamo troppo sul sales, deve esserci la componente digital"): TOLTE "Head of Sales",
+    # "Responsabile Commerciale" e "Country Manager", che portavano vendita pura (un terzo dei titoli in coda);
+    # AGGIUNTE le formule dove il digitale e' il centro e c'e' anche il commerciale.
+    "E-commerce Sales Manager",
+    "Performance Marketing Manager",
+    "Marketing Automation Manager",
+    "Growth Marketing Manager",
+    "Digital Business Development",
     # "Business Development Manager" RIMOSSA: il BizDev e' escluso da
     # TITLE_EXCLUSIONS, quindi questa query spendeva richieste per raccogliere
     # annunci che venivano scartati subito dopo.
@@ -2026,9 +2040,7 @@ SEARCH_KEYWORDS = [
     "B2B Marketing Manager",
     "E-commerce Manager",
     "Chief Marketing Officer",
-    "Country Manager",
     "Responsabile Marketing",
-    "Responsabile Commerciale",
     # 13/11/2026 (richiesta di Giovanni, dopo il caso del «Country Marketing Manager Italy»
     # perso): query larghe per prendere TUTTE le offerte digital e le figure vicine.
     "Digital",
@@ -4316,7 +4328,52 @@ def chi_ha_valutato(job) -> str:
     return "stima a keyword, NON letta da un modello"
 
 
-def _corpo_testo(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospetti, gia_candidato, ripubblicate, segnalazioni):
+# Annunci il cui testo non si e' potuto scaricare (08/12/2026, decisione di Giovanni). Prima prendevano esattamente 50 ("troppo scarno",
+# vedi il prompt) e passavano la soglia mescolati alle offerte valutate davvero: dal 30 al 70% di quelle sopra 50 in una sera. Ora vanno in
+# fondo alla mail, in una sezione a parte senza punteggio: si vedono (nessuno scarto dal titolo) ma non si confondono con le valutate.
+MIN_CARATTERI_TESTO = 200
+MAX_SENZA_TESTO = 10
+
+
+def separa_senza_testo(offerte, limite=MAX_SENZA_TESTO):
+    """-> (offerte con testo, offerte senza testo ordinate dalla piu' recente, al massimo `limite`; None = tutte)."""
+    con, senza = [], []
+    for job in offerte:
+        testo = (job.testo_completo or job.snippet or "").strip()
+        (senza if len(testo) < MIN_CARATTERI_TESTO else con).append(job)
+    senza.sort(key=lambda j: j.date or "", reverse=True)
+    return con, (senza if limite is None else senza[:limite])
+
+
+def _sezione_senza_testo_testo(senza_testo):
+    if not senza_testo:
+        return ""
+    body = "===============================\n"
+    body += f"SENZA DESCRIZIONE, DA APRIRE ({len(senza_testo)})\n"
+    body += "===============================\n"
+    body += "Il testo dell'annuncio non si e' potuto scaricare: nessun punteggio, apri il link per giudicare.\n\n"
+    for i, job in enumerate(senza_testo, 1):
+        body += f"{i}. {job.title} - {job.company} ({job.city})\n   {job.link}\n"
+    return body + "\n"
+
+
+def _sezione_senza_testo_html(senza_testo, esc):
+    if not senza_testo:
+        return ""
+    righe = [
+        f'<h2 style="font-size:15px;margin:26px 0 6px;padding-bottom:5px;border-bottom:2px solid #d1d9e0">Senza descrizione, da aprire '
+        f'<span style="color:#59636e;font-weight:normal">({len(senza_testo)})</span></h2>',
+        '<p style="color:#59636e;margin:0 0 10px">Il testo dell\'annuncio non si &egrave; potuto scaricare: nessun punteggio, apri il link per giudicare.</p>',
+        '<ul style="margin:0 0 20px;padding-left:22px">',
+    ]
+    for job in senza_testo:
+        righe.append(f'<li style="margin-bottom:6px"><a href="{esc(job.link)}" style="color:#0969da;text-decoration:none">{esc(job.title)}</a>'
+                     f'<span style="color:#59636e"> &mdash; {esc(job.company)} ({esc(job.city)})</span></li>')
+    righe.append('</ul>')
+    return "".join(righe)
+
+
+def _corpo_testo(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospetti, gia_candidato, ripubblicate, segnalazioni, senza_testo=None):
     """Versione testo semplice del corpo email: fallback per i client che non
     renderizzano HTML, e copia leggibile del contenuto."""
     body = ""
@@ -4423,10 +4480,11 @@ def _corpo_testo(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospet
             body += f"Candidatura Spontanea: {p.get('spontaneous_application', 'N/D')}\n"
             body += f"Contatto Chiave (LinkedIn): {p.get('key_person', 'N/D')}\n"
             body += "---------------------------------------------------------\n\n"
+    body += _sezione_senza_testo_testo(senza_testo)
     return body
 
 
-def _corpo_html(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospetti, gia_candidato, ripubblicate, segnalazioni, data_oggi):
+def _corpo_html(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospetti, gia_candidato, ripubblicate, segnalazioni, data_oggi, senza_testo=None):
     """Versione HTML del corpo email: titolo cliccabile, punteggio a colpo
     d'occhio e una sezione "da guardare per prime" in cima.
     Con decine di offerte al giorno il testo semplice diventa una parete in cui
@@ -4596,6 +4654,7 @@ def _corpo_html(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospett
                 f'</div>'
             )
 
+    parti.append(_sezione_senza_testo_html(senza_testo, esc))
     parti.append('</div>')
     return "".join(parti)
 
@@ -4763,6 +4822,12 @@ def invia_email(nuove_offerte):
 
     data_oggi = datetime.now().strftime("%d/%m/%Y")
 
+    # Gli annunci senza testo vanno in una sezione a parte, in fondo (vedi separa_senza_testo).
+    nuove_offerte, senza_testo = separa_senza_testo(nuove_offerte, limite=None)
+    if len(senza_testo) > MAX_SENZA_TESTO:
+        logging.info(f"Senza descrizione: {len(senza_testo)} annunci, in mail i {MAX_SENZA_TESTO} piu' recenti.")
+    senza_testo = senza_testo[:MAX_SENZA_TESTO]
+
     # Un solo ordinamento globale, riusato per tre cose: la sezione "da guardare
     # per prime", l'ordine dentro ogni città e l'ordine di generazione dei CV.
     offerte_ordinate = sorted(nuove_offerte, key=_prob_ordinabile, reverse=True)
@@ -4794,8 +4859,8 @@ def invia_email(nuove_offerte):
     prospects = _carica_prospects()
     segnalazioni = carica_segnalazioni_aziende()
 
-    testo = _corpo_testo(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospetti, gia_candidato, ripubblicate, segnalazioni)
-    corpo_html = _corpo_html(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospetti, gia_candidato, ripubblicate, segnalazioni, data_oggi)
+    testo = _corpo_testo(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospetti, gia_candidato, ripubblicate, segnalazioni, senza_testo=senza_testo)
+    corpo_html = _corpo_html(offerte_ordinate, offerte_per_citta, info_cv, prospects, sospetti, gia_candidato, ripubblicate, segnalazioni, data_oggi, senza_testo=senza_testo)
 
     # mixed( alternative(plain, html), allegati... ): dentro "alternative" le
     # parti vanno dalla meno preferita alla più preferita, i client mostrano
@@ -4847,7 +4912,7 @@ def invia_email(nuove_offerte):
             # `candidature.py` fa scegliere quali marcare come candidatura, dato
             # che offerte_giornaliere.json viene svuotato subito dopo l'invio.
             try:
-                registra_offerte_inviate(offerte_ordinate)
+                registra_offerte_inviate(offerte_ordinate + senza_testo)
             except Exception as e:
                 logging.error(f"Errore aggiornamento storico offerte inviate: {e}")
             registra_invio_email()
@@ -5417,7 +5482,7 @@ def esegui_scraping_job(orario_label):
         LhhScraper(),
         IQMSelezioneScraper(),
         PraxiScraper(),
-        HaysScraper(),
+        # HaysScraper() spento l'08/12/2026: zero offerte grezze da 102 run consecutivi.
         ReverseGroupScraper(),
         # Siti careers delle grandi aziende, letti alla fonte (ATS): un
         # "portale" solo per la pipeline, molte aziende dentro.

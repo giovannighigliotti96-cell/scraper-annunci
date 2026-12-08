@@ -36,7 +36,7 @@ if __name__ == "__main__":
         LhhScraper(),
         IQMSelezioneScraper(),
         PraxiScraper(),
-        HaysScraper(),
+        # HaysScraper() spento l'08/12/2026: zero offerte grezze da 102 run consecutivi.
         ReverseGroupScraper(),
         # Siti careers delle grandi aziende, letti alla fonte (ATS): un
         # "portale" solo per la pipeline, molte aziende dentro.

@@ -1,0 +1,156 @@
+# -*- coding: utf-8 -*-
+"""Ricerca riorientata sul digitale (08/12/2026, richiesta di Giovanni: "siamo troppo sul sales, io sono un digital che unisce il sales").
+Prompt con il CUORE DEL RUOLO, query di ricerca digital al posto di quelle sales, Hays spento, annunci senza testo in una sezione a parte della mail,
+consegna serale anche senza candidati ATS. Nessuna rete, nessuna mail. Esecuzione:  python -m pytest test_digital_al_centro.py"""
+import json
+import os
+import re
+import sys
+import tempfile
+import unittest
+from datetime import date
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, QUI)
+import scraper as S  # noqa: E402
+
+OGGI = date.today().isoformat()
+
+
+def offerta(titolo, testo, prob=70, data=OGGI):
+    return S.ScrapedJob(titolo, "Azienda", "LinkedIn", "https://esempio.it/" + titolo.replace(" ", "-"), data, "", "Base", 0, "Milano",
+                        "ibrido", "ok", prob, "motivo", testo, valutato_da="llm")
+
+
+def portali(testo):
+    righe = [r.split("#", 1)[0] for r in testo.splitlines()]
+    return set(re.findall(r"\b(\w+Scraper)\(\)", " ".join(righe)))
+
+
+class TestPromptCuoreDelRuolo(unittest.TestCase):
+    def test_il_prompt_dei_portali_chiede_il_cuore_del_ruolo(self):
+        p = S._MATCH_LLM_SYSTEM_TEMPLATE
+        self.assertIn("IL CUORE DEL RUOLO", p)
+        self.assertIn("su quali numeri viene misurata", p)
+        for parola in ("Digital", "Marketing", "Vendita"):
+            self.assertIn(f"- {parola}:", p)
+
+    def test_la_vendita_resta_sotto_45_anche_se_l_azienda_e_digitale(self):
+        p = S._MATCH_LLM_SYSTEM_TEMPLATE
+        self.assertRegex(p, r"Vendita.*massimo e' 45|Vendita.*massimo è 45")
+        self.assertIn("SaaS", p)
+        self.assertIn("Agency Sales", p)
+
+    def test_la_vecchia_scappatoia_del_marketing_non_c_e_piu(self):
+        self.assertNotIn("vendita senza componente digitale o di marketing", S._MATCH_LLM_SYSTEM_TEMPLATE)
+
+    def test_la_motivazione_comincia_dal_cuore(self):
+        self.assertIn("la prima parola è il cuore del ruolo", S._MATCH_LLM_SYSTEM_TEMPLATE)
+
+    def test_il_prompt_si_formatta_ancora_col_cv(self):
+        self.assertIn("CV_FINTO", S._MATCH_LLM_SYSTEM_TEMPLATE.format(cv_testo="CV_FINTO"))
+
+    def test_i_due_prompt_della_sera_hanno_la_stessa_regola(self):
+        for nome in ("PROMPT_VALUTAZIONE_1745.md", "PROMPT_VALUTAZIONE_BLOCCO.md"):
+            p = os.path.join(QUI, "ats_diretto", nome)
+            if not os.path.exists(p):
+                self.skipTest("ats_diretto non presente (solo in locale)")
+            t = open(p, encoding="utf-8").read()
+            self.assertIn("Cuore del ruolo", t, nome)
+            self.assertNotIn("Vendita pura senza componente digitale o di marketing", t, nome)
+
+
+class TestQueryDiRicerca(unittest.TestCase):
+    def test_tolte_le_query_di_vendita_pura(self):
+        for q in ("Head of Sales", "Responsabile Commerciale", "Country Manager"):
+            self.assertNotIn(q, S.SEARCH_KEYWORDS)
+
+    def test_aggiunte_le_query_digital(self):
+        for q in ("E-commerce Sales Manager", "Performance Marketing Manager", "Marketing Automation Manager",
+                  "Growth Marketing Manager", "Digital Business Development"):
+            self.assertIn(q, S.SEARCH_KEYWORDS)
+
+    def test_restano_le_formule_miste_digital_e_sales(self):
+        for q in ("Digital Sales Manager", "Digital Sales & Marketing Manager", "Sales & Marketing Manager", "Responsabile Marketing e Vendite"):
+            self.assertIn(q, S.SEARCH_KEYWORDS)
+
+    def test_nessuna_query_doppia(self):
+        self.assertEqual(len(S.SEARCH_KEYWORDS), len(set(S.SEARCH_KEYWORDS)))
+
+
+class TestHaysSpento(unittest.TestCase):
+    def test_hays_non_gira_in_nessuno_dei_due_ingressi(self):
+        manuale = open(os.path.join(QUI, "run_manual_scrape.py"), encoding="utf-8").read()
+        sorgente = open(os.path.join(QUI, "scraper.py"), encoding="utf-8").read()
+        job = sorgente[sorgente.index("def esegui_scraping_job"):]
+        job = job[:job.index("\ndef ", 10)]
+        self.assertNotIn("HaysScraper", portali(manuale))
+        self.assertNotIn("HaysScraper", portali(job))
+
+
+class TestSezioneSenzaTesto(unittest.TestCase):
+    def test_separa_per_lunghezza_del_testo(self):
+        buona = offerta("Digital Marketing Manager", "x" * 900)
+        vuota = offerta("Outside Sales Representative", "Outside Sales Representative")
+        con, senza = S.separa_senza_testo([buona, vuota])
+        self.assertEqual([j.title for j in con], ["Digital Marketing Manager"])
+        self.assertEqual([j.title for j in senza], ["Outside Sales Representative"])
+
+    def test_al_massimo_dieci_le_piu_recenti(self):
+        vuote = [offerta(f"Ruolo {i}", "", data=f"2026-11-{10 + i:02d}") for i in range(14)]
+        _, senza = S.separa_senza_testo(vuote)
+        self.assertEqual(len(senza), S.MAX_SENZA_TESTO)
+        self.assertEqual(S.MAX_SENZA_TESTO, 10)
+        self.assertEqual(senza[0].title, "Ruolo 13")
+
+    def test_la_mail_le_mostra_in_fondo_senza_punteggio(self):
+        buona = offerta("Digital Marketing Manager", "x" * 900, prob=80)
+        vuota = offerta("Sr Partner Sales Manager", "", prob=50)
+        html = S._corpo_html([buona], {"Milano": [buona]}, {}, [], [], {}, {}, {"offerte": [], "autocandidature": []}, "08/12/2026",
+                             senza_testo=[vuota])
+        testo = S._corpo_testo([buona], {"Milano": [buona]}, {}, [], [], {}, {}, {"offerte": [], "autocandidature": []}, senza_testo=[vuota])
+        for corpo in (html, testo):
+            self.assertIn("senza descrizione, da aprire", corpo.lower())
+            self.assertIn("Sr Partner Sales Manager", corpo)
+            self.assertGreater(corpo.index("Sr Partner Sales Manager"), corpo.index("Digital Marketing Manager"))
+        self.assertNotIn("50%", html[html.index("Senza descrizione"):])
+
+    def test_senza_offerte_vuote_la_mail_non_cambia(self):
+        buona = offerta("Digital Marketing Manager", "x" * 900)
+        args = ([buona], {"Milano": [buona]}, {}, [], [], {}, {}, {"offerte": [], "autocandidature": []})
+        self.assertEqual(S._corpo_testo(*args), S._corpo_testo(*args, senza_testo=[]))
+        self.assertNotIn("Senza descrizione", S._corpo_html(*args, "08/12/2026"))
+
+
+class TestConsegnaSenzaCandidatiAts(unittest.TestCase):
+    """01 e 02/12/2026: il giro ATS si e' interrotto (PC), mancava candidati.json e la consegna buttava via anche la valutazione di Claude sui portali."""
+
+    def _cartella(self, **file):
+        d = tempfile.mkdtemp()
+        for nome, contenuto in file.items():
+            with open(os.path.join(d, nome + ".json"), "w", encoding="utf-8") as f:
+                json.dump(contenuto, f)
+        return d
+
+    def test_solo_la_valutazione_dei_portali_si_consegna_lo_stesso(self):
+        import pubblica_offerte_ats as P
+        d = self._cartella(valutazioni_coda={"123": {"p": 70, "m": "ok", "mod": "ibrido", "ral": ""}})
+        cand, val, vc = P.dati_consegna(d)
+        self.assertEqual((cand, val), ([], {}))
+        self.assertIn("123", vc)
+
+    def test_niente_di_niente_resta_un_errore(self):
+        import pubblica_offerte_ats as P
+        with self.assertRaises(SystemExit):
+            P.dati_consegna(self._cartella())
+
+    def test_con_i_candidati_ats_tutto_come_prima(self):
+        import pubblica_offerte_ats as P
+        d = self._cartella(candidati=[{"n": 1}], valutazioni={"1": {"p": 60}})
+        cand, val, vc = P.dati_consegna(d)
+        self.assertEqual(cand, [{"n": 1}])
+        self.assertIsNone(vc)
+
+
+if __name__ == "__main__":
+    unittest.main()

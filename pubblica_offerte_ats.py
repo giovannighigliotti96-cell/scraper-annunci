@@ -163,6 +163,20 @@ def avvia_mail(ultimo_invio, momento=None):
     print("workflow email.yml avviato" if r.returncode == 0 else f"ATTENZIONE: workflow email.yml NON avviato: {r.stderr.strip()[:200]}")
 
 
+def dati_consegna(cart):
+    """-> (candidati ATS, loro valutazioni, valutazioni della coda dei portali o None).
+    08/12/2026: basta UNA delle due parti. Il 01 e 02/12 il giro ATS si era interrotto (PC) e senza candidati.json la consegna usciva,
+    buttando via anche la valutazione di Claude sulle offerte dei portali gia' fatta: la mail delle 23:30 partiva con i punteggi grezzi."""
+    candidati = leggi(os.path.join(cart, "candidati.json"), [])
+    valutazioni = leggi(os.path.join(cart, "valutazioni.json"), {})
+    vc = leggi(os.path.join(cart, "valutazioni_coda.json"), None)          # facoltativo: mia valutazione delle voci dei portali nella coda
+    if not (candidati and valutazioni):
+        candidati, valutazioni = [], {}
+    if not candidati and not vc:
+        sys.exit("Ne' candidati ATS valutati ne' valutazioni della coda nella cartella del giro: nessuna consegna.")
+    return candidati, valutazioni, vc
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cartella", nargs="?")
@@ -178,11 +192,7 @@ def main():
     if not a.cartella:
         sys.exit("Indica la cartella del giro, oppure --atteso.")
     cart = os.path.abspath(a.cartella)
-    candidati = leggi(os.path.join(cart, "candidati.json"), [])
-    valutazioni = leggi(os.path.join(cart, "valutazioni.json"), {})
-    if not candidati or not valutazioni:
-        sys.exit("Mancano candidati.json o valutazioni.json nella cartella del giro: nessuna consegna.")
-    vc = leggi(os.path.join(cart, "valutazioni_coda.json"), None)          # facoltativo: mia valutazione di TUTTE le voci dei portali nella coda
+    candidati, valutazioni, vc = dati_consegna(cart)
     esito = pubblica(applica_consegna, a.invia, a.remoto, a.ramo, candidati=candidati, valutazioni=valutazioni, valutazioni_coda=vc)
     if esito is None:
         return
