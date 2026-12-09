@@ -2779,6 +2779,34 @@ class BaseScraper:
     def scrape(self, city_name, city_config):
         return []
 
+# LinkedIn risponde 429 (troppe richieste) a una ricerca ogni tanto. Prima la ricerca veniva abbandonata subito e senza traccia: si perdevano
+# proprio le query digital (misurato il 09/12/2026: 2 su 12). Ora si aspetta e si riprova, e se non passa lo si scrive nel log.
+LINKEDIN_TENTATIVI = 3
+LINKEDIN_PAUSA_S = 10      # pausa prima del secondo tentativo; poi triplica (10, 30)
+LINKEDIN_PAUSA_MAX_S = 60  # tetto anche se LinkedIn chiede di piu' con Retry-After
+
+
+def get_con_riprova(url, params, headers, timeout, etichetta=""):
+    """GET che su un 429 aspetta e riprova (Retry-After rispettato fino al tetto). Qualunque altro esito si restituisce subito."""
+    pausa = LINKEDIN_PAUSA_S
+    for tentativo in range(1, LINKEDIN_TENTATIVI + 1):
+        risposta = requests.get(url, params=params, headers=headers, timeout=timeout)
+        if risposta.status_code != 429:
+            return risposta
+        if tentativo == LINKEDIN_TENTATIVI:
+            logging.warning(f"LinkedIn ({etichetta}): HTTP 429 anche dopo {LINKEDIN_TENTATIVI} tentativi, ricerca persa.")
+            return risposta
+        try:
+            richiesta = float((getattr(risposta, "headers", None) or {}).get("Retry-After", 0))
+        except (TypeError, ValueError):
+            richiesta = 0
+        attesa = min(max(pausa, richiesta), LINKEDIN_PAUSA_MAX_S)
+        logging.info(f"LinkedIn ({etichetta}): HTTP 429, riprovo tra {attesa:.0f}s (tentativo {tentativo}/{LINKEDIN_TENTATIVI}).")
+        time.sleep(attesa)
+        pausa *= 3
+    return risposta
+
+
 class LinkedInScraper(BaseScraper):
     """
     LinkedIn Jobs — usa l'endpoint HTML pubblico /jobs/search/ con parsing JSON-LD.
@@ -2843,7 +2871,7 @@ class LinkedInScraper(BaseScraper):
                         "User-Agent": USER_AGENT_CHROME,
                         "Accept-Language": "it-IT,it;q=0.9",
                     }
-                    response = requests.get(url, params=params, headers=headers, timeout=12)
+                    response = get_con_riprova(url, params, headers, 12, etichetta=f"{kw} - {city_name}, pagina {page_num}")
                     logging.info(f"{self.portal_name} ({kw} - {city_name}, pagina {page_num}): HTTP {response.status_code}")
 
                     if response.status_code != 200:
