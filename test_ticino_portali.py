@@ -99,8 +99,8 @@ class TestSedeDaiPortaliNazionali(unittest.TestCase):
 
 
 class TestIngressiDelRunUsanoGliStessiPortali(unittest.TestCase):
-    """Il workflow GitHub «Scraping offerte» lancia run_manual_scrape.py, NON esegui_scraping_job: ognuno ha il suo elenco di portali. Il 19/11/2026 jobs.ch era stato
-    aggiunto solo a esegui_scraping_job e per tre giorni non e' mai girato in produzione (nessuna voce JobsCh in stato_portali.json)."""
+    """Il workflow GitHub «Scraping offerte» lancia run_manual_scrape.py: e' l'unico elenco di portali (la copia in scraper.py, esegui_scraping_job, e' stata tolta
+    il 09/12/2026: il 19/11 jobs.ch era stato aggiunto solo a quella copia e per tre giorni non e' mai girato)."""
 
     @staticmethod
     def portali(testo):
@@ -108,12 +108,8 @@ class TestIngressiDelRunUsanoGliStessiPortali(unittest.TestCase):
         righe = [r for r in testo.splitlines() if not r.lstrip().startswith("#")]
         return sorted(set(re.findall(r"\b(\w+Scraper)\(\)", " ".join(righe))))
 
-    def test_run_manual_scrape_ha_gli_stessi_portali_di_esegui_scraping_job(self):
-        import inspect
-        radice = os.path.dirname(os.path.abspath(__file__))
-        manuale = self.portali(open(os.path.join(radice, "run_manual_scrape.py"), encoding="utf-8").read())
-        schedulato = self.portali(inspect.getsource(S.esegui_scraping_job))
-        self.assertEqual(manuale, schedulato)
+    def test_non_esiste_piu_una_seconda_copia_del_ciclo(self):
+        self.assertFalse(hasattr(S, "esegui_scraping_job"))
 
     def test_jobsch_gira_nel_workflow(self):
         radice = os.path.dirname(os.path.abspath(__file__))
@@ -275,8 +271,8 @@ class TestJobsChScraper(unittest.TestCase):
         self.assertEqual(len(S.filtra_offerte_per_citta(jobs, S.CITIES["Ticino"])), 1)
 
     def test_il_portale_e_tra_quelli_del_run(self):
-        import inspect
-        self.assertIn("JobsChScraper()", inspect.getsource(S.esegui_scraping_job))
+        radice = os.path.dirname(os.path.abspath(__file__))
+        self.assertIn("JobsChScraper()", open(os.path.join(radice, "run_manual_scrape.py"), encoding="utf-8").read())
 
 
 if __name__ == "__main__":

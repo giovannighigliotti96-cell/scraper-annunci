@@ -21,6 +21,9 @@ class TestTettoSuEtichetteAggirate(unittest.TestCase):
         for m in ("Sales: quota su nuovi clienti", "Commerciale: portafoglio", "Operations: logistica", "Product: roadmap di un'app", "Strategia: piano d'impresa"):
             self.assertEqual(S.limita_per_cuore(80, m), 45, m)
 
+    def test_business_manager_it_di_akkodis_del_09_12(self):
+        self.assertEqual(S.limita_per_cuore(78, "Business: gestione P&L, budgeting e sviluppo clienti."), 45)
+
     def test_digital_e_marketing_non_cambiano(self):
         for m in ("Digital: campagne a pagamento", "Marketing: brand e comunicazione", "  Digital: lead generation"):
             self.assertEqual(S.limita_per_cuore(80, m), 80, m)

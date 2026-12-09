@@ -76,14 +76,10 @@ class TestSecondoGiroTesti(unittest.TestCase):
         with mock.patch.object(S, "_safe_get", side_effect=Exception("rete")):
             self.assertEqual(S.recupera_testi_mancanti(vuote, pausa=0, massimo=3), 0)
 
-    def test_il_secondo_giro_c_e_in_entrambi_gli_ingressi(self):
+    def test_il_secondo_giro_c_e_prima_della_valutazione(self):
         qui = os.path.dirname(os.path.abspath(__file__))
         manuale = open(os.path.join(qui, "run_manual_scrape.py"), encoding="utf-8").read()
-        sorgente = open(os.path.join(qui, "scraper.py"), encoding="utf-8").read()
-        job = sorgente[sorgente.index("def esegui_scraping_job"):]
-        job = job[:job.index("\ndef ", 10)]
-        for testo in (manuale, job):
-            self.assertLess(testo.index("recupera_testi_mancanti("), testo.index("arricchisci_offerte_con_llm("))
+        self.assertLess(manuale.index("recupera_testi_mancanti("), manuale.index("arricchisci_offerte_con_llm("))
 
 
 if __name__ == "__main__":

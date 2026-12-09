@@ -11,10 +11,10 @@ sys.path.insert(0, os.path.dirname(__file__))
 
 from aziende_dirette import AziendeDiretteScraper
 from scraper import (
-    LinkedInScraper, MichaelPageScraper, PagePersonnelScraper,
-    WyserScraper, LhhScraper, GiGroupScraper, ManpowerScraper,
-    IQMSelezioneScraper, PraxiScraper, AntalScraper, HaysScraper,
-    ReverseGroupScraper, AdamiScraper, JobsChScraper,
+    LinkedInScraper, MichaelPageScraper,
+    WyserScraper, LhhScraper,
+    IQMSelezioneScraper, PraxiScraper,
+    ReverseGroupScraper, JobsChScraper,
     CITIES, load_viste, save_viste, load_giornaliere,
     save_giornaliere, filtra_offerte_per_citta,
     dedup_offerte, aggiorna_stato_portali, arricchisci_offerte_con_llm,
@@ -30,7 +30,7 @@ if __name__ == "__main__":
 
     scrapers = [
         LinkedInScraper(),
-        JobsChScraper(),        # solo Ticino: negli altri cicli esce subito. Va qui E in esegui_scraping_job: il workflow lancia questo script (il 19/11 era solo li' e non girava)
+        JobsChScraper(),        # solo Ticino: negli altri cicli esce subito. il workflow lancia questo script
         MichaelPageScraper(),
         WyserScraper(),
         LhhScraper(),
@@ -96,7 +96,7 @@ if __name__ == "__main__":
     except Exception as e:
         print(f"Monitoraggio aziende target fallito: {str(e)[:90]}")
 
-    # Deduplicazione (logica condivisa con esegui_scraping_job in scraper.py:
+    # Deduplicazione (logica condivisa in scraper.py:
     # match_level/work_mode/probabilita/motivazione sono già stati calcolati una
     # volta dentro scraper.scrape(), dedup_offerte non li ricalcola).
     viste = load_viste()

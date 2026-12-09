@@ -99,13 +99,10 @@ class TestQueryDiRicerca(unittest.TestCase):
 
 
 class TestHaysSpento(unittest.TestCase):
-    def test_hays_non_gira_in_nessuno_dei_due_ingressi(self):
+    def test_hays_non_gira(self):
         manuale = open(os.path.join(QUI, "run_manual_scrape.py"), encoding="utf-8").read()
-        sorgente = open(os.path.join(QUI, "scraper.py"), encoding="utf-8").read()
-        job = sorgente[sorgente.index("def esegui_scraping_job"):]
-        job = job[:job.index("\ndef ", 10)]
         self.assertNotIn("HaysScraper", portali(manuale))
-        self.assertNotIn("HaysScraper", portali(job))
+        self.assertFalse(hasattr(S, "HaysScraper"))
 
 
 class TestSezioneSenzaTesto(unittest.TestCase):
