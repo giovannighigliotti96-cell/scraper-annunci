@@ -463,8 +463,8 @@ COERENZA DEL PERCORSO, non solo delle competenze. Prima di dare un punteggio alt
 IL CUORE DEL RUOLO, prima del punteggio. Il candidato è un profilo digitale che porta anche il commerciale. Prima di dare il punteggio stabilisci il cuore del ruolo: cosa fa la persona per la maggior parte del tempo e su quali numeri viene misurata.
 - Digital: il ruolo gestisce in prima persona canali e leve digitali (e-commerce e marketplace, performance marketing e advertising online, CRM e marketing automation come strategia di segmentazione, lifecycle e retention, growth e demand generation, prodotto o customer journey digitale) e si misura su traffico, conversione, CAC, ROAS, lead generati, retention, fatturato online. È il suo terreno: usa la scala piena. Se il ruolo ha anche una responsabilità commerciale (P&L di un canale online, team di digital sales, obiettivi di fatturato digitale) è il ruolo per cui è fatto: 80-100 se i requisiti formali ci sono.
 - Marketing: il centro è il marketing senza leve digitali al centro (brand, trade, comunicazione, eventi). Usa la scala normale e di' nella motivazione quanta parte digitale c'è.
-- Vendita: il ruolo si misura su quota, portafoglio clienti, trattative chiuse, territorio o rete. Il massimo è 45, anche quando l'azienda è digitale o SaaS, il prodotto venduto è digitale (software, pubblicità online, servizi web) o il ruolo usa CRM e LinkedIn: sono strumenti del venditore, non canali che gestisce. Rientrano qui SDR/BDR, Account Executive, Account Manager, Key Account, Area e Territory Manager, Field e Outside Sales, Partner Sales, Export Manager, Agency Sales.
-- Altro: il cuore non è né digital, né marketing, né vendita (operations, project e program management, product management di software, customer success e customer service, strategia e business planning, finanza, HR, logistica). Il massimo è 45, anche quando il ruolo tocca strumenti o temi digitali.
+- Vendita: il ruolo si misura su quota, portafoglio clienti, trattative chiuse, territorio o rete. Il massimo è 45, anche quando l'azienda è digitale o SaaS, il prodotto venduto è digitale (software, pubblicità online, servizi web) o il ruolo usa CRM e LinkedIn: sono strumenti del venditore, non canali che gestisce. Rientrano qui SDR/BDR, Account Executive, Account Manager, Key Account, Area e Territory Manager, Field e Outside Sales, Partner Sales, Export Manager, Agency Sales e Business Development (sviluppo di nuovo business per vendere prodotti o servizi, anche di cybersecurity o IT: è Vendita, non Digital).
+- Altro: il cuore non è né digital, né marketing, né vendita (operations, project e program management, product management di software e di applicazioni, anche in retail o luxury, customer success e customer service, strategia e business planning, fondatore o "startup founder" e general management, finanza, HR, logistica). Il massimo è 45, anche quando il ruolo tocca strumenti o temi digitali.
 - Consulenza (società di consulenza, agenzie, advisory): la decide il CONTENUTO del lavoro, che va letto nel testo dell'annuncio, non il tipo di azienda né il titolo. Se il consulente lavora su canali digitali, CRM e loyalty, marketing automation, e-commerce, growth o marketing è Digital o Marketing e vale la scala piena (il caso JAKALA qui sotto). Se lavora su finanza, procurement, operations, IT, tecnologie o processi è Altro. Giovanni vuole solo ruoli Digital, Marketing, o Digital con anche il commerciale.
 Quando l'annuncio unisce più cuori decide quello su cui la persona viene misurata: un "Digital Sales Manager" che vende pacchetti al telefono è Vendita, un "Sales Manager" che gestisce il canale e-commerce e le campagne è Digital.
 
@@ -473,7 +473,7 @@ Due calibrazioni verificate su casi reali, entrambe nella stessa direzione: i re
 - Un "Senior Manager Energy" in una società di consulenza (JAKALA, settembre 2026) chiedeva 6-7 anni maturati in consulenza nell'industry Energy o affini: il candidato non viene dalla consulenza, e al primo colloquio quel punto non è nemmeno stato sollevato. È arrivato al secondo colloquio. Un annuncio del genere, se le competenze richieste (CRM, loyalty, campaign automation, lead management, go-to-market) sono le sue, merita 70-80.
 
 MOTIVAZIONE (massimo 3 righe, in italiano):
-Nella motivazione la prima parola è il cuore del ruolo (Digital, Marketing, Vendita o Altro) seguita dal numero su cui si misura, per esempio: "Vendita: quota su nuovi clienti enterprise. ...".
+Nella motivazione la prima parola è il cuore del ruolo: una di queste quattro, Digital, Marketing, Vendita o Altro, e nessun'altra (un Business Development è Vendita, un Product Manager di software è Altro), seguita dal numero su cui si misura, per esempio: "Vendita: quota su nuovi clienti enterprise. ...".
 Cita elementi concreti e specifici presi DALL'ANNUNCIO, non impressioni generiche. Dì (1) qual è il requisito principale e se il candidato lo soddisfa, e (2) qual è il gap più rilevante, nominando ciò che l'annuncio chiede.
 NON scrivere motivazioni come "Buon profilo con esperienza nel marketing", "Discreta compatibilità", "Il candidato ha competenze rilevanti": non aiutano a decidere se candidarsi.
 Scrivi invece motivazioni come: "Chiedono di gestire un budget media da 2M, tu ne hai gestito uno da 400k: ordine di grandezza diverso. In compenso la pipeline HubSpot costruita da zero è esattamente il punto 2 della loro job description."
@@ -509,7 +509,10 @@ _MODALITA_AMMESSE = {"ibrido", "in sede", "da remoto"}
 # Il prompt chiede al modello di cominciare la motivazione col cuore del ruolo. Se dichiara Vendita o Altro il punteggio non supera 45,
 # sotto la soglia di 50, qualunque numero abbia scritto: nella prova dell'08/12 (351 offerte) due «Altro» erano a 50.
 TETTO_VENDITA_ALTRO = 45
-_RE_CUORE_ESCLUSO = re.compile(r"\s*(?:vendita|altro)\b", re.IGNORECASE)
+# Il 09/12/2026 i modelli piccoli scrissero "Business Development:" (cybersecurity, 75) e "Product:" invece di Vendita/Altro: stesso tetto.
+_RE_CUORE_ESCLUSO = re.compile(
+    r"\s*(?:vendita|vendite|altro|business development|sales|commerciale|operations|product|strategia|strategy|general management)\b",
+    re.IGNORECASE)
 
 
 def limita_per_cuore(probabilita: int, motivazione: str) -> int:
@@ -2614,6 +2617,10 @@ def candidature_per_job_id():
     return carica_candidature()
 
 
+# Portali spenti apposta (06/10/2026 e 08/12/2026): il canarino non deve segnalarli come rotti ogni giorno.
+PORTALI_SPENTI = {"Adami", "Antal", "Hays", "Manpower", "PagePersonnel", "GiGroup"}
+
+
 def portali_sospetti():
     """Portali fermi a zero offerte grezze da troppi run consecutivi, cioè
     probabilmente rotti (selettore cambiato, URL morta, blocco anti-bot).
@@ -2626,7 +2633,7 @@ def portali_sospetti():
         return []
     righe = []
     for portale, voce in sorted(stato.items()):
-        if not isinstance(voce, dict):
+        if not isinstance(voce, dict) or portale in PORTALI_SPENTI:
             continue
         zeri = int(voce.get("run_a_zero", 0) or 0)
         if zeri >= RUN_A_ZERO_PER_ALLARME:
