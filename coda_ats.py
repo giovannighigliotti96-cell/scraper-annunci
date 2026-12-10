@@ -23,7 +23,7 @@ def _modalita(testo):
 
 def voce_coda(o, v):
     """Una voce nel formato di offerte_giornaliere.json (lo stesso di ScrapedJob.to_dict)."""
-    p = S.limita_per_cuore(int(v["p"]), v.get("m", ""))          # Vendita/Altro al massimo 45 (08/12/2026)
+    p = S.limita_per_titolo(S.limita_per_cuore(int(v["p"]), v.get("m", "")), o["titolo"])          # Vendita/Altro al massimo 45 (08/12/2026)
     return {
         "title": o["titolo"], "company": o["azienda"], "portal": PORTALE_ATS, "link": o["link"],
         "date": o.get("data") or "", "snippet": "",
@@ -39,7 +39,7 @@ def prepara(candidati, valutazioni, viste, coda, soglia=SOGLIA):
     voci = []
     for o in candidati:
         v = valutazioni.get(str(o["n"]))
-        if v is not None and S.limita_per_cuore(int(v["p"]), v.get("m", "")) >= soglia:
+        if v is not None and S.limita_per_titolo(S.limita_per_cuore(int(v["p"]), v.get("m", "")), o["titolo"]) >= soglia:
             voci.append(voce_coda(o, v))
     jobs = [S.ScrapedJob.from_dict(x) for x in voci]
     firme_coda = set()
@@ -81,7 +81,7 @@ def applica_valutazioni(coda, valutazioni, soglia=SOGLIA):
             senza.append(v)
             nuova.append(v)
             continue
-        p = S.limita_per_cuore(int(val["p"]), val.get("m", ""))          # Vendita/Altro al massimo 45 (08/12/2026)
+        p = S.limita_per_titolo(S.limita_per_cuore(int(val["p"]), val.get("m", "")), v.get("title"))          # Vendita/Altro al massimo 45 (08/12/2026)
         if p < soglia:
             rimosse.append((v, p))
             continue

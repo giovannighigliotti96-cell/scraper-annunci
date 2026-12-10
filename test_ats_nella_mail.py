@@ -13,7 +13,7 @@ import scraper as S  # noqa: E402
 import coda_ats as C  # noqa: E402
 
 
-def cand(n, azienda="ShippyPro", titolo="Key Account Manager", citta="Milano", link=None, data="2026-11-09"):
+def cand(n, azienda="ShippyPro", titolo="Growth Marketing Manager", citta="Milano", link=None, data="2026-11-09"):
     return {"n": n, "azienda": azienda, "titolo": titolo, "citta": citta, "luogo": citta, "data": data, "ats": "factorial",
             "link": link or f"https://ats.example/{n}", "testo_pieno": "Testo intero dell'annuncio. " * 20}
 
@@ -39,7 +39,7 @@ class TestPrepara(unittest.TestCase):
         voci, _, _ = C.prepara([cand(1)], {"1": val(80, "Perfetta per te.", "ibrido", "45-55k")}, viste=set(), coda=[])
         self.assertEqual(len(voci), 1)
         j = S.ScrapedJob.from_dict(voci[0])
-        self.assertEqual((j.title, j.company, j.city, j.probabilita), ("Key Account Manager", "ShippyPro", "Milano", 80))
+        self.assertEqual((j.title, j.company, j.city, j.probabilita), ("Growth Marketing Manager", "ShippyPro", "Milano", 80))
         self.assertEqual(j.valutato_da, "llm")                # cosi' la seconda valutazione automatica non la rifa'
         self.assertIn("Claude", j.modello)                    # la mail dice chi ha dato il punteggio
         self.assertEqual(j.motivazione, "Perfetta per te.")
@@ -53,7 +53,7 @@ class TestPrepara(unittest.TestCase):
         self.assertEqual([v["title"] for v in voci], ["Altro"])         # 49 fuori, 50 dentro, senza valutazione fuori
 
     def test_ripubblicazione_gia_recapitata_viene_scartata(self):
-        S.segnature_storico = lambda: {(S._pulisci_per_segnatura("Key Account Manager"), S._pulisci_per_segnatura("ShippyPro")): "2026-11-02"}
+        S.segnature_storico = lambda: {(S._pulisci_per_segnatura("Growth Marketing Manager"), S._pulisci_per_segnatura("ShippyPro")): "2026-11-02"}
         voci, _, scartate = C.prepara([cand(1)], {"1": val()}, viste=set(), coda=[])
         self.assertEqual(voci, [])
         self.assertEqual(len(scartate), 1)
@@ -66,8 +66,8 @@ class TestPrepara(unittest.TestCase):
         self.assertEqual(len(scartate), 1)
 
     def test_aziende_con_nome_simile_ma_diverso_non_sono_doppioni(self):
-        S.carica_storico_offerte = lambda: [{"titolo": "Key Account Manager", "azienda": "Philips Healthcare", "data_invio": "2026-11-01"}]
-        voci, _, _ = C.prepara([cand(1, azienda="Philips", titolo="Key Account Manager")], {"1": val()}, viste=set(), coda=[])
+        S.carica_storico_offerte = lambda: [{"titolo": "Growth Marketing Manager", "azienda": "Philips Healthcare", "data_invio": "2026-11-01"}]
+        voci, _, _ = C.prepara([cand(1, azienda="Philips", titolo="Growth Marketing Manager")], {"1": val()}, viste=set(), coda=[])
         self.assertEqual(len(voci), 1)
 
     def test_nella_coda_la_variante_del_nome_e_lo_stesso_doppione(self):
@@ -81,7 +81,7 @@ class TestPrepara(unittest.TestCase):
         self.assertEqual(voci, [])
 
     def test_gia_nella_coda_come_offerta_di_portale_non_si_duplica(self):
-        coda = [job_portale("Key Account Manager", "ShippyPro").to_dict()]
+        coda = [job_portale("Growth Marketing Manager", "ShippyPro").to_dict()]
         voci, _, scartate = C.prepara([cand(1)], {"1": val()}, viste=set(), coda=coda)
         self.assertEqual(voci, [])
         self.assertEqual(len(scartate), 1)
@@ -101,7 +101,7 @@ class TestTogliCopiePortale(unittest.TestCase):
         return j
 
     def test_se_esiste_la_copia_ats_si_toglie_quella_del_portale(self):
-        batch = [job_portale("Key Account Manager", "ShippyPro"), self.ats("Key Account Manager", "ShippyPro")]
+        batch = [job_portale("Growth Marketing Manager", "ShippyPro"), self.ats("Growth Marketing Manager", "ShippyPro")]
         tenute = S.togli_copie_portale_di_ats(batch)
         self.assertEqual([j.portal for j in tenute], [C.PORTALE_ATS])
 

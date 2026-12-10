@@ -521,6 +521,22 @@ def limita_per_cuore(probabilita: int, motivazione: str) -> int:
     return probabilita
 
 
+# Il 10/12/2026 il modello piccolo chiamo' "Digital" un Account Executive puro (osapiens: quota, demo, chiusura) e lo mando' come avviso a 90. Il prompt
+# elenca questi titoli come Vendita ma il modello non sempre lo segue: per i titoli che non lasciano dubbi il tetto vale anche nel codice. Non scarta:
+# sotto 50 l'offerta non arriva. L'Account Manager di agenzia (marketing, media, digital, comunicazione) e' gestione clienti e non e' toccato.
+_RE_TITOLO_VENDITA = re.compile(
+    r"\b(?:account executive|key account|national account|regional account|sales representative|sales rep|outside sales|inside sales|territory manager|"
+    r"area manager|area sales|channel sales|partner sales|field sales|sdr|bdr)\b", re.IGNORECASE)
+_RE_ACCOUNT_MANAGER = re.compile(r"\baccount manager\b", re.IGNORECASE)
+_RE_AGENZIA = re.compile(r"marketing|media|advertising|social|digital|comunicazion|communication|brand|content|creative|\bpr\b", re.IGNORECASE)
+
+
+def limita_per_titolo(probabilita: int, titolo) -> int:
+    t = titolo or ""
+    vendita = bool(_RE_TITOLO_VENDITA.search(t)) or (bool(_RE_ACCOUNT_MANAGER.search(t)) and not _RE_AGENZIA.search(t))
+    return min(probabilita, TETTO_VENDITA_ALTRO) if vendita else probabilita
+
+
 def _leggi_valutazione(dati: dict) -> tuple:
     """Normalizza la risposta JSON di un fornitore in
     (probabilita, motivazione, modalita, dettaglio_modalita, ral).
@@ -1253,7 +1269,7 @@ def arricchisci_offerte_con_llm(offerte, scadenza=None):
               flush=True)
         if risultato is not None:
             probabilita, motivazione, modalita, dettaglio, ral = risultato
-            job.probabilita, job.motivazione = probabilita, motivazione
+            job.probabilita, job.motivazione = limita_per_titolo(probabilita, job.title), motivazione
             if ral:
                 job.ral = ral
             # La modalita' letta dall'LLM sostituisce quella dedotta dai pattern

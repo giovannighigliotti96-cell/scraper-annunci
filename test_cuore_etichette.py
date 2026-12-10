@@ -35,6 +35,29 @@ class TestTettoSuEtichetteAggirate(unittest.TestCase):
         self.assertEqual(S.limita_per_cuore(80, "Digital: vendite online su e-commerce"), 80)
 
 
+class TestTettoSuTitoliDiVendita(unittest.TestCase):
+    """10/12/2026: osapiens «Senior Account Executive Italy - Digital Sales» (quota, demo, chiusura) era a 90 perche' il modello l'aveva chiamato Digital."""
+
+    def test_titoli_di_vendita_pura_a_45(self):
+        for t in ("Senior Account Executive Italy - Digital Sales", "Account Executive", "KEY ACCOUNT MANAGER | COMMERCIALE B2B | NORD ITALIA",
+                  "Territory Manager |Johnson & Johnson MedTech | Nord-Est Italy", "Team Lead BDR", "SDR - Sales Development Representative",
+                  "PMC SIP-Outside Sales Representative VIII", "Area Manager", "National Account Manager", "Sr Partner Sales Manager"):
+            self.assertEqual(S.limita_per_titolo(90, t), 45, t)
+
+    def test_i_ruoli_digital_e_marketing_non_cambiano(self):
+        for t in ("E-Commerce Business Developer", "CRM Campaign Specialist", "Growth Marketer", "Head of Digital Marketing",
+                  "Digital Account Manager Italy - Burson", "Social Media Account Manager", "Marketing Account Manager",
+                  "Digital Sales Manager e-commerce", "Responsabile E-commerce"):
+            self.assertEqual(S.limita_per_titolo(90, t), 90, t)
+
+    def test_non_alza_un_punteggio_basso(self):
+        self.assertEqual(S.limita_per_titolo(30, "Account Executive"), 30)
+
+    def test_titolo_vuoto_o_none(self):
+        self.assertEqual(S.limita_per_titolo(80, ""), 80)
+        self.assertEqual(S.limita_per_titolo(80, None), 80)
+
+
 class TestPromptNomina(unittest.TestCase):
     def test_il_prompt_dice_dove_vanno_i_casi_che_sono_sfuggiti(self):
         p = S._MATCH_LLM_SYSTEM_TEMPLATE
