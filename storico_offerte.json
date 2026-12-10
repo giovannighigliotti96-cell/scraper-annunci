@@ -1,5 +1,104 @@
 [
   {
+    "job_id": "https://ch.linkedin.com/jobs/view/digital-marketing-crm-specialist-at-dsquared2-4498739842",
+    "data_invio": "2026-12-10",
+    "titolo": "DIGITAL MARKETING & CRM SPECIALIST",
+    "azienda": "DSQUARED2",
+    "citta": "Ticino",
+    "portale": "LinkedIn",
+    "probabilita": 60,
+    "link": "https://ch.linkedin.com/jobs/view/digital-marketing-crm-specialist-at-dsquared2-4498739842",
+    "recruiter": "Digitale Consulente"
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-campaign-and-content-strategist-at-connecta-partners-4497932767",
+    "data_invio": "2026-12-10",
+    "titolo": "Senior Campaign and Content Strategist",
+    "azienda": "Connecta Partners",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/senior-campaign-and-content-strategist-at-connecta-partners-4497932767",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-product-marketing-manager-at-cleafy-4500432923",
+    "data_invio": "2026-12-10",
+    "titolo": "Senior Product Marketing Manager",
+    "azienda": "Cleafy",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/senior-product-marketing-manager-at-cleafy-4500432923",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/crm-campaign-specialist-at-pillar-4499619232",
+    "data_invio": "2026-12-10",
+    "titolo": "CRM Campaign Specialist",
+    "azienda": "Pillar",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/crm-campaign-specialist-at-pillar-4499619232",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/global-ai-digital-marketing-specialist-at-abb-4499655326",
+    "data_invio": "2026-12-10",
+    "titolo": "Global AI Digital Marketing Specialist",
+    "azienda": "ABB",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/global-ai-digital-marketing-specialist-at-abb-4499655326",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/MILAN/Marketing-Lead---Private-Banking--Wealth-Management---Investment_REQ-10126067",
+    "data_invio": "2026-12-10",
+    "titolo": "Marketing Lead - Private Banking, Wealth Management & Investment",
+    "azienda": "ING",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 55,
+    "link": "https://ing.wd3.myworkdayjobs.com/ICSGBLCOR/job/MILAN/Marketing-Lead---Private-Banking--Wealth-Management---Investment_REQ-10126067",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/creator-partnerships-lead-at-rendi-4497959990",
+    "data_invio": "2026-12-10",
+    "titolo": "Creator & Partnerships Lead",
+    "azienda": "Rendi",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 52,
+    "link": "https://it.linkedin.com/jobs/view/creator-partnerships-lead-at-rendi-4497959990",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/paid-media-specialist-divisione-sea-at-pdr-web-agency-4498700469",
+    "data_invio": "2026-12-10",
+    "titolo": "Paid Media Specialist - Divisione SEA",
+    "azienda": "PDR Web Agency",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/paid-media-specialist-divisione-sea-at-pdr-web-agency-4498700469",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/responsabile-marketing-vendite-at-subacco-lake-como-4500405776",
+    "data_invio": "2026-12-10",
+    "titolo": "Responsabile marketing vendite",
+    "azienda": "SuBacco Lake Como",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/responsabile-marketing-vendite-at-subacco-lake-como-4500405776",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/growth-marketer-at-aptus-ai-4500290719",
     "data_invio": "2026-12-09",
     "titolo": "Growth Marketer",
@@ -4298,105 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 50,
     "link": "https://it.linkedin.com/jobs/view/ai-operations-manager-at-bdai-advisory-4494207851",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/demand-generation-specialist-at-thermo-fisher-scientific-4495931793",
-    "data_invio": "2026-11-30",
-    "titolo": "Demand Generation Specialist",
-    "azienda": "ThermoFisher Scientific",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 50,
-    "link": "https://it.linkedin.com/jobs/view/demand-generation-specialist-at-thermo-fisher-scientific-4495931793",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/national-account-manager-at-biouty-srl-4494633994",
-    "data_invio": "2026-11-29",
-    "titolo": "National Account Manager",
-    "azienda": "Biouty Srl",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 90,
-    "link": "https://it.linkedin.com/jobs/view/national-account-manager-at-biouty-srl-4494633994",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/cvm-manager-europe-at-zegna-4463382664",
-    "data_invio": "2026-11-29",
-    "titolo": "CVM Manager - Europe",
-    "azienda": "Zegna",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 90,
-    "link": "https://it.linkedin.com/jobs/view/cvm-manager-europe-at-zegna-4463382664",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/team-lead-bdr-at-jet-hr-4495252140",
-    "data_invio": "2026-11-29",
-    "titolo": "Team Lead BDR",
-    "azienda": "Jet HR",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 80,
-    "link": "https://it.linkedin.com/jobs/view/team-lead-bdr-at-jet-hr-4495252140",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/category-manager-small-domestic-appliances-m-f-d-at-bsh-elettrodomestici-italia-4479356635",
-    "data_invio": "2026-11-29",
-    "titolo": "Category Manager Small Domestic Appliances (m/f/d)",
-    "azienda": "BSH Elettrodomestici Italia",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 78,
-    "link": "https://it.linkedin.com/jobs/view/category-manager-small-domestic-appliances-m-f-d-at-bsh-elettrodomestici-italia-4479356635",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/key-account-manager-commerciale-b2b-nord-italia-at-saleance-4477331069",
-    "data_invio": "2026-11-29",
-    "titolo": "KEY ACCOUNT MANAGER | COMMERCIALE B2B | NORD ITALIA",
-    "azienda": "Saleance",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 75,
-    "link": "https://it.linkedin.com/jobs/view/key-account-manager-commerciale-b2b-nord-italia-at-saleance-4477331069",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/account-manager-m-f-d-robotics-europe-at-qualcomm-4479118685",
-    "data_invio": "2026-11-29",
-    "titolo": "Account Manager (m/f/d), Robotics - Europe",
-    "azienda": "Qualcomm",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 72,
-    "link": "https://it.linkedin.com/jobs/view/account-manager-m-f-d-robotics-europe-at-qualcomm-4479118685",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/italy-cybersecurity-sales-manager-mfd-at-vesterling-ag-4496015771",
-    "data_invio": "2026-11-29",
-    "titolo": "Italy: Cybersecurity Sales Manager (mfd)",
-    "azienda": "Vesterling AG",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 70,
-    "link": "https://it.linkedin.com/jobs/view/italy-cybersecurity-sales-manager-mfd-at-vesterling-ag-4496015771",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/manager-proposition-manure-cluster-seet-at-lely-italia-4488480500",
-    "data_invio": "2026-11-29",
-    "titolo": "Manager Proposition - Manure CLUSTER SEET",
-    "azienda": "Lely Italia",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 70,
-    "link": "https://it.linkedin.com/jobs/view/manager-proposition-manure-cluster-seet-at-lely-italia-4488480500",
     "recruiter": ""
   }
 ]
