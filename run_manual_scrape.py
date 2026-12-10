@@ -112,11 +112,8 @@ if __name__ == "__main__":
     recupera_testi_mancanti(nuove_offerte)
     nuove_offerte = arricchisci_offerte_con_llm(nuove_offerte)
 
-    # Alert immediato per le offerte ad alta affinita': il valore sta nel
-    # candidarsi lo stesso giorno, non nove ore dopo (vedi invia_alert_immediato).
-    segnalate = invia_alert_immediato(nuove_offerte)
-    if segnalate:
-        print(f"Alert immediato inviato per {segnalate} offerte sopra la soglia.")
+    # L'avviso immediato NON parte piu' da qui (10/12/2026): il modello piccolo sbagliava il «cuore del ruolo» (un Account Executive a 90 alle 03:00).
+    # Gli avvisi li manda Claude, dal PC, dopo i passaggi delle 11:00 e 16:30 (ats_diretto/valutazione_avvisi.ps1, avvisi_giorno.py).
 
     giornaliere = load_giornaliere()
     for job in nuove_offerte:

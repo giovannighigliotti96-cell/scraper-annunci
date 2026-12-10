@@ -83,7 +83,7 @@ def applica_atteso(wt, **_):
     return "ATS diretti attesi per la mail di oggi", 0
 
 
-def applica_consegna(wt, candidati, valutazioni, valutazioni_coda=None):
+def applica_consegna(wt, candidati, valutazioni, valutazioni_coda=None, solo_coda=False):
     """Dentro il worktree: (se ci sono) applica la MIA valutazione a tutta la coda, calcola cosa aggiungere con i criteri dei portali e scrive coda, viste
     e stato 'consegnato'. valutazioni_coda = {job_id: {"p","m","mod","ral"}}: sostituisce i punteggi di Groq nel formato di produzione (una sola mail)."""
     os.chdir(wt)
@@ -99,7 +99,7 @@ def applica_consegna(wt, candidati, valutazioni, valutazioni_coda=None):
             print(f"   tolta dalla coda ({p}%): {v['company']} | {v['title']}")
         for v in senza:
             print(f"   ATTENZIONE senza mia valutazione (resta quella di {v.get('modello') or v.get('valutato_da')}): {v['company']} | {v['title']}")
-    voci, ids, scartate = C.prepara(candidati, valutazioni, set(viste), coda)
+    voci, ids, scartate = ([], [], []) if solo_coda else C.prepara(candidati, valutazioni, set(viste), coda)
     os.chdir(QUI)
     print(f"da aggiungere {len(voci)} | scartate {len(scartate)} | coda attuale {len(coda)} voci")
     for j, motivo in scartate:
@@ -112,6 +112,8 @@ def applica_consegna(wt, candidati, valutazioni, valutazioni_coda=None):
         for i in ids:
             viste[i] = now
         scrivi(os.path.join(wt, "offerte_viste.json"), viste)
+    if solo_coda:        # passaggi di giorno (11:00, 16:30): aggiornano la coda ma NON dichiarano consegnati gli ATS di oggi, che la mail delle 18:05 aspetta
+        return "Coda dei portali: valutazione di Claude (passaggio di giorno)", 0
     scrivi_stato(wt, "consegnato", len(voci))
     return f"ATS diretti: {len(voci)} offerte valutate per la mail unica", len(voci)
 
@@ -183,6 +185,7 @@ def main():
     ap.add_argument("--atteso", action="store_true")
     ap.add_argument("--invia", action="store_true")
     ap.add_argument("--non-avviare-mail", action="store_true")
+    ap.add_argument("--solo-coda", action="store_true", help="passaggi di giorno: aggiorna solo la coda dei portali, non tocca ats_stato.json ne' gli ATS")
     ap.add_argument("--remoto", default="origin")
     ap.add_argument("--ramo", default="main")
     a = ap.parse_args()
@@ -193,8 +196,8 @@ def main():
         sys.exit("Indica la cartella del giro, oppure --atteso.")
     cart = os.path.abspath(a.cartella)
     candidati, valutazioni, vc = dati_consegna(cart)
-    esito = pubblica(applica_consegna, a.invia, a.remoto, a.ramo, candidati=candidati, valutazioni=valutazioni, valutazioni_coda=vc)
-    if esito is None:
+    esito = pubblica(applica_consegna, a.invia, a.remoto, a.ramo, candidati=candidati, valutazioni=valutazioni, valutazioni_coda=vc, solo_coda=a.solo_coda)
+    if esito is None or a.solo_coda:
         return
     sys.path.insert(0, os.path.join(QUI, "ats_diretto"))
     import segna_viste                                  # valutate = viste, anche quelle scartate come doppioni (non devono tornare domani)
