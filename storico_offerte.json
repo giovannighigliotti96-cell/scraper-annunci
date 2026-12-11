@@ -1,5 +1,137 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/marketing-manager-expansion-at-pillar-4500103057",
+    "data_invio": "2026-12-11",
+    "titolo": "Marketing Manager Expansion",
+    "azienda": "Pillar",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 76,
+    "link": "https://it.linkedin.com/jobs/view/marketing-manager-expansion-at-pillar-4500103057",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/digital-sales-marketing-manager-at-sgb-humangest-holding-4499173153",
+    "data_invio": "2026-12-11",
+    "titolo": "Digital Sales Marketing Manager",
+    "azienda": "SGB HUMANGEST HOLDING",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 74,
+    "link": "https://it.linkedin.com/jobs/view/digital-sales-marketing-manager-at-sgb-humangest-holding-4499173153",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/head-of-geo-digital-marketing-ai-search-at-hays-4498758512",
+    "data_invio": "2026-12-11",
+    "titolo": "Head of GEO | Digital Marketing & AI Search",
+    "azienda": "Hays",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 62,
+    "link": "https://it.linkedin.com/jobs/view/head-of-geo-digital-marketing-ai-search-at-hays-4498758512",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/cro-lead-at-venchi-4499693809",
+    "data_invio": "2026-12-11",
+    "titolo": "CRO Lead",
+    "azienda": "Venchi",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 62,
+    "link": "https://it.linkedin.com/jobs/view/cro-lead-at-venchi-4499693809",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/crm-lifecycle-specialist-at-pillar-4499701617",
+    "data_invio": "2026-12-11",
+    "titolo": "CRM Lifecycle Specialist",
+    "azienda": "Pillar",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/crm-lifecycle-specialist-at-pillar-4499701617",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://jobs.dolcegabbana.com/job/Milano-Global-Go-to-Market-Brand-Strategy-Senior-Manager/1465387833/",
+    "data_invio": "2026-12-11",
+    "titolo": "Global Go-to-Market Brand Strategy Senior Manager",
+    "azienda": "Dolce & Gabbana",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 55,
+    "link": "https://jobs.dolcegabbana.com/job/Milano-Global-Go-to-Market-Brand-Strategy-Senior-Manager/1465387833/",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/storytelling-and-narrative-lead-at-canonical-4501090147",
+    "data_invio": "2026-12-11",
+    "titolo": "Storytelling and narrative lead",
+    "azienda": "Canonical",
+    "citta": "Remoto",
+    "portale": "LinkedIn",
+    "probabilita": 52,
+    "link": "https://it.linkedin.com/jobs/view/storytelling-and-narrative-lead-at-canonical-4501090147",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/social-media-manager-at-tready-soluzioni-digitali-4501352119",
+    "data_invio": "2026-12-11",
+    "titolo": "Social media manager",
+    "azienda": "TREADY SOLUZIONI DIGITALI",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/social-media-manager-at-tready-soluzioni-digitali-4501352119",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/communication-marketing-specialist-at-cib-consorzio-italiano-biogas-4500682794",
+    "data_invio": "2026-12-11",
+    "titolo": "Communication & Marketing Specialist",
+    "azienda": "CIB - Consorzio Italiano Biogas",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/communication-marketing-specialist-at-cib-consorzio-italiano-biogas-4500682794",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-business-developer-at-dedagroup-4483855977",
+    "data_invio": "2026-12-11",
+    "titolo": "Senior Business Developer",
+    "azienda": "Dedagroup",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/senior-business-developer-at-dedagroup-4483855977",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/transformation-pmo-lead-at-hitachi-energy-4501333935",
+    "data_invio": "2026-12-11",
+    "titolo": "Transformation PMO Lead",
+    "azienda": "Hitachi Energy",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/transformation-pmo-lead-at-hitachi-energy-4501333935",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Milan-Milano-Italy/Italy---HP-Indigo-Onboarding-Project-Manager_3171204",
+    "data_invio": "2026-12-11",
+    "titolo": "Italy - HP Indigo Onboarding Project Manager",
+    "azienda": "Hp",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 50,
+    "link": "https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/Milan-Milano-Italy/Italy---HP-Indigo-Onboarding-Project-Manager_3171204",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://ch.linkedin.com/jobs/view/digital-marketing-crm-specialist-at-dsquared2-4498739842",
     "data_invio": "2026-12-10",
     "titolo": "DIGITAL MARKETING & CRM SPECIALIST",
@@ -4265,138 +4397,6 @@
     "portale": "ATS diretto",
     "probabilita": 70,
     "link": "https://jobs.ashbyhq.com/doctolib/dd6f918a-efec-4669-adeb-62ae54d5723f",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://jobs.workable.com/view/riVwFfLBbXYMjLejc64oQT/hybrid-marketing-manager-(new-channel-b2c)-in-milan-at-treatwell",
-    "data_invio": "2026-11-30",
-    "titolo": "Marketing Manager (New Channel B2C)",
-    "azienda": "Treatwell",
-    "citta": "Milano",
-    "portale": "ATS diretto",
-    "probabilita": 62,
-    "link": "https://jobs.workable.com/view/riVwFfLBbXYMjLejc64oQT/hybrid-marketing-manager-(new-channel-b2c)-in-milan-at-treatwell",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/clienteling-vic-events-manager-at-langosteria-4495920862",
-    "data_invio": "2026-11-30",
-    "titolo": "Clienteling, VIC & Events Manager",
-    "azienda": "Langosteria",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 58,
-    "link": "https://it.linkedin.com/jobs/view/clienteling-vic-events-manager-at-langosteria-4495920862",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://inrecruiting.intervieweb.it/facileit/jobs/paid-marketing-manager-automotive-742715/it/",
-    "data_invio": "2026-11-30",
-    "titolo": "Paid Marketing Manager – Automotive",
-    "azienda": "Facileit",
-    "citta": "Milano",
-    "portale": "ATS diretto",
-    "probabilita": 55,
-    "link": "https://inrecruiting.intervieweb.it/facileit/jobs/paid-marketing-manager-automotive-742715/it/",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://ch.linkedin.com/jobs/view/coordinator-business-model-evolution-at-vf-corporation-4495960893",
-    "data_invio": "2026-11-30",
-    "titolo": "Coordinator, Business Model Evolution",
-    "azienda": "VF Corporation",
-    "citta": "Ticino",
-    "portale": "LinkedIn",
-    "probabilita": 52,
-    "link": "https://ch.linkedin.com/jobs/view/coordinator-business-model-evolution-at-vf-corporation-4495960893",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Quartino-Ticino-Switzerland/Product-Marketing-Chapter-Leader_JR00054718",
-    "data_invio": "2026-11-30",
-    "titolo": "Product Marketing Chapter Leader",
-    "azienda": "Abb",
-    "citta": "Ticino",
-    "portale": "ATS diretto",
-    "probabilita": 52,
-    "link": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Quartino-Ticino-Switzerland/Product-Marketing-Chapter-Leader_JR00054718",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/wholesale-trade-marketing-manager-at-venchi-4495918539",
-    "data_invio": "2026-11-30",
-    "titolo": "Wholesale Trade Marketing Manager",
-    "azienda": "Venchi",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 50,
-    "link": "https://it.linkedin.com/jobs/view/wholesale-trade-marketing-manager-at-venchi-4495918539",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://myportal.lhh.com/it/it/application/job-description/JN%20-112026-1210314",
-    "data_invio": "2026-11-30",
-    "titolo": "Area Manager Wholesale - DACH",
-    "azienda": "BADENOCH + CLARK",
-    "citta": "Milano",
-    "portale": "LHH",
-    "probabilita": 50,
-    "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-112026-1210314?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/influencer-talent-manager-at-grafton-recruitment-4494519507",
-    "data_invio": "2026-11-30",
-    "titolo": "Influencer & Talent Manager",
-    "azienda": "Grafton Recruitment",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 50,
-    "link": "https://it.linkedin.com/jobs/view/influencer-talent-manager-at-grafton-recruitment-4494519507",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/export-area-manager-hvac-at-desmo%C2%AE-4495929817",
-    "data_invio": "2026-11-30",
-    "titolo": "Export Area Manager | HVAC",
-    "azienda": "desmo®",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 50,
-    "link": "https://it.linkedin.com/jobs/view/export-area-manager-hvac-at-desmo%C2%AE-4495929817",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/customer-service-manager-at-cosmint-4485736079",
-    "data_invio": "2026-11-30",
-    "titolo": "Customer Service Manager",
-    "azienda": "Cosmint",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 50,
-    "link": "https://it.linkedin.com/jobs/view/customer-service-manager-at-cosmint-4485736079",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://ch.linkedin.com/jobs/view/group-head-of-customer-operations-at-valley-medical-center-clinics-4496322948",
-    "data_invio": "2026-11-30",
-    "titolo": "Group Head of Customer Operations",
-    "azienda": "Valley Medical Center & Clinics",
-    "citta": "Ticino",
-    "portale": "LinkedIn",
-    "probabilita": 50,
-    "link": "https://ch.linkedin.com/jobs/view/group-head-of-customer-operations-at-valley-medical-center-clinics-4496322948",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/ai-operations-manager-at-bdai-advisory-4494207851",
-    "data_invio": "2026-11-30",
-    "titolo": "AI Operations Manager",
-    "azienda": "BdAi Advisory",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 50,
-    "link": "https://it.linkedin.com/jobs/view/ai-operations-manager-at-bdai-advisory-4494207851",
     "recruiter": ""
   }
 ]
