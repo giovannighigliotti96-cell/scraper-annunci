@@ -1,4 +1,17 @@
 {
-  "offerte": [],
+  "offerte": [
+    {
+      "titolo": "Dec 11th 2026 What happens when scientific possibility meets product reality?",
+      "link": "https://www.mane.com/",
+      "azienda": "Mane Italia Srl",
+      "citta": "Milano"
+    },
+    {
+      "titolo": "What happens when scientific possibility meets product reality?",
+      "link": "https://www.mane.com/media/what-happens-when-scientific-possibility-meets-product-reality",
+      "azienda": "Mane Italia Srl",
+      "citta": "Milano"
+    }
+  ],
   "autocandidature": []
 }
