@@ -19,5 +19,26 @@
     "valutato_da": "llm",
     "recruiter": "",
     "modello": "Claude Sonnet 5.5 (testo intero dell'annuncio, valutato in chat)"
+  },
+  {
+    "title": "Account ExecutiveItaly",
+    "company": "MyParcel",
+    "portal": "LinkedIn",
+    "link": "https://it.linkedin.com/jobs/view/account-executiveitaly-at-myparcel-4491308942",
+    "date": "2026-12-10",
+    "snippet": "",
+    "match_level": "Base",
+    "match_count": 0,
+    "city": "Milano",
+    "work_mode": "unverified",
+    "fetch_status": "http_error",
+    "probabilita": 55,
+    "motivazione": "Testo dell'annuncio non recuperato: punteggio indicativo, calcolato dal solo titolo. Testo offerta non analizzabile",
+    "testo_completo": "Account ExecutiveItaly",
+    "ral": "",
+    "dettaglio_modalita": "",
+    "valutato_da": "euristica",
+    "recruiter": "",
+    "modello": ""
   }
 ]
