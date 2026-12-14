@@ -1,5 +1,71 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/founding-growth-marketer-at-flottando-4501791564",
+    "data_invio": "2026-12-14",
+    "titolo": "Founding Growth Marketer",
+    "azienda": "Flottando",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 68,
+    "link": "https://it.linkedin.com/jobs/view/founding-growth-marketer-at-flottando-4501791564",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/digital-store%C2%A0ecommerce%C2%A0trader-at-qvc-italy-4500954184",
+    "data_invio": "2026-12-14",
+    "titolo": "Digital Store Ecommerce Trader",
+    "azienda": "QVC Italia",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/digital-store%C2%A0ecommerce%C2%A0trader-at-qvc-italy-4500954184",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/gtm-engineer-marketing-growth-at-fit2you-group-4499942796",
+    "data_invio": "2026-12-14",
+    "titolo": "GTM Engineer (Marketing & Growth)",
+    "azienda": "FIT2YOU Group",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/gtm-engineer-marketing-growth-at-fit2you-group-4499942796",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/content-manager-senior-expert-at-logotel-4500969955",
+    "data_invio": "2026-12-14",
+    "titolo": "Content Manager Senior Expert",
+    "azienda": "Logotel",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/content-manager-senior-expert-at-logotel-4500969955",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/growth-marketing-specialist-at-one-tech-4501236365",
+    "data_invio": "2026-12-14",
+    "titolo": "Growth Marketing Specialist",
+    "azienda": "ONE Tech",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/growth-marketing-specialist-at-one-tech-4501236365",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/marketing-coordinator-at-normal-a-s-4501223290",
+    "data_invio": "2026-12-14",
+    "titolo": "Marketing Coordinator",
+    "azienda": "NORMAL A/S",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/marketing-coordinator-at-normal-a-s-4501223290",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/crm-manager-luxury-sustainable-fashion-at-desmo%C2%AE-4500927054",
     "data_invio": "2026-12-13",
     "titolo": "CRM Manager | Luxury & Sustainable Fashion",
@@ -4331,72 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 27,
     "link": "https://it.linkedin.com/jobs/view/ai-transformation-senior-consultant-at-kpmg-italy-4462953324",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/digital-account-manager-italy-burson-at-burson-4495713629",
-    "data_invio": "2026-12-05",
-    "titolo": "Digital Account Manager Italy - Burson",
-    "azienda": "Burson",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 27,
-    "link": "https://it.linkedin.com/jobs/view/digital-account-manager-italy-burson-at-burson-4495713629",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/responsabile-commerciale-servizi-sanita-integrativa-at-lavoropi%C3%B9-spa-4498537755",
-    "data_invio": "2026-12-05",
-    "titolo": "RESPONSABILE COMMERCIALE SERVIZI - SANITA' INTEGRATIVA",
-    "azienda": "Lavoropiù SpA",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 27,
-    "link": "https://it.linkedin.com/jobs/view/responsabile-commerciale-servizi-sanita-integrativa-at-lavoropi%C3%B9-spa-4498537755",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/head-of-sales-at-medi-market-italia-4497530962",
-    "data_invio": "2026-12-05",
-    "titolo": "Head of Sales",
-    "azienda": "Medi-Market Italia",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 27,
-    "link": "https://it.linkedin.com/jobs/view/head-of-sales-at-medi-market-italia-4497530962",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/digital-marketing-manager-at-assist-digital-4494864404",
-    "data_invio": "2026-12-05",
-    "titolo": "Digital Marketing Manager",
-    "azienda": "Assist Digital",
-    "citta": "Remoto",
-    "portale": "LinkedIn",
-    "probabilita": 26,
-    "link": "https://it.linkedin.com/jobs/view/digital-marketing-manager-at-assist-digital-4494864404",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/silicon-alliances-ecosystem-development-manager-at-canonical-4489126211",
-    "data_invio": "2026-12-05",
-    "titolo": "Silicon Alliances Ecosystem Development Manager",
-    "azienda": "Canonical",
-    "citta": "Remoto",
-    "portale": "LinkedIn",
-    "probabilita": 26,
-    "link": "https://it.linkedin.com/jobs/view/silicon-alliances-ecosystem-development-manager-at-canonical-4489126211",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/group-regional-business-manager-m-f-d-aerospace-defense-government-at-emerson-4481295259",
-    "data_invio": "2026-12-05",
-    "titolo": "Group Regional Business Manager (m/f/d) - Aerospace/Defense/Government",
-    "azienda": "Emerson",
-    "citta": "Remoto",
-    "portale": "LinkedIn",
-    "probabilita": 24,
-    "link": "https://it.linkedin.com/jobs/view/group-regional-business-manager-m-f-d-aerospace-defense-government-at-emerson-4481295259",
     "recruiter": ""
   }
 ]
