@@ -124,5 +124,26 @@
     "valutato_da": "llm",
     "recruiter": "",
     "modello": "Claude Sonnet 5.5 (testo intero dell'annuncio, valutato in chat)"
+  },
+  {
+    "title": "HVAC Project Manager 2",
+    "company": "Jci",
+    "portal": "ATS diretto",
+    "link": "https://jci.wd5.myworkdayjobs.com/jci_confidential/job/Cinisello-Balsamo-Milano-Italy/HVAC-Project-Manager-2_WD30287923",
+    "date": "2026-12-15",
+    "snippet": "",
+    "match_level": "Base",
+    "match_count": 0,
+    "city": "Milano",
+    "work_mode": "unverified",
+    "fetch_status": "ok",
+    "probabilita": 50,
+    "motivazione": "Testo dell'annuncio assente (0 caratteri): dal solo titolo, HVAC Project Manager 2 a Cinisello Balsamo, sembra project management tecnico di impianti, ma non si puo' valutare con certezza. Punteggio neutro.",
+    "testo_completo": "",
+    "ral": "",
+    "dettaglio_modalita": "",
+    "valutato_da": "llm",
+    "recruiter": "",
+    "modello": "Claude Sonnet 5.5 (testo intero dell'annuncio, valutato in chat)"
   }
 ]
