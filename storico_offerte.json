@@ -1,5 +1,126 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/media-performance-marketing-manager-at-rinascente-4501137976",
+    "data_invio": "2026-12-17",
+    "titolo": "Media & Performance Marketing Manager",
+    "azienda": "Rinascente",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 78,
+    "link": "https://it.linkedin.com/jobs/view/media-performance-marketing-manager-at-rinascente-4501137976",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/head-of-sales-h-f-milan-at-eskimoz-4502186275",
+    "data_invio": "2026-12-17",
+    "titolo": "Head of Sales H/F - Milan",
+    "azienda": "Eskimoz",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 75,
+    "link": "https://it.linkedin.com/jobs/view/head-of-sales-h-f-milan-at-eskimoz-4502186275",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/european-marketing-manager-at-walker-lovell-4503049979",
+    "data_invio": "2026-12-17",
+    "titolo": "European Marketing Manager",
+    "azienda": "Walker Lovell",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 70,
+    "link": "https://it.linkedin.com/jobs/view/european-marketing-manager-at-walker-lovell-4503049979",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/pr-digital-manager-at-palazzo-parigi-hotel-grand-spa-4502114449",
+    "data_invio": "2026-12-17",
+    "titolo": "PR & Digital Manager",
+    "azienda": "Palazzo Parigi Hotel & Grand Spa",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 70,
+    "link": "https://it.linkedin.com/jobs/view/pr-digital-manager-at-palazzo-parigi-hotel-grand-spa-4502114449",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/membership-operations-executive-at-the-robin-club-4501155928",
+    "data_invio": "2026-12-17",
+    "titolo": "Membership & Operations Executive",
+    "azienda": "The Robin Club",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 70,
+    "link": "https://it.linkedin.com/jobs/view/membership-operations-executive-at-the-robin-club-4501155928",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-paid-media-consultant-at-caffeina-ideas-never-sleep-4503249363",
+    "data_invio": "2026-12-17",
+    "titolo": "Senior Paid Media Consultant",
+    "azienda": "Caffeina | Ideas Never Sleep.",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 70,
+    "link": "https://it.linkedin.com/jobs/view/senior-paid-media-consultant-at-caffeina-ideas-never-sleep-4503249363",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/digital-marketing-specialist-at-carlo-gavazzi-automation-4502765196",
+    "data_invio": "2026-12-17",
+    "titolo": "Digital Marketing Specialist",
+    "azienda": "Carlo Gavazzi Automation",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 62,
+    "link": "https://it.linkedin.com/jobs/view/digital-marketing-specialist-at-carlo-gavazzi-automation-4502765196",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/ww-marketing-manager-luxury-industry-at-retail-search-srl-4501149194",
+    "data_invio": "2026-12-17",
+    "titolo": "WW Marketing Manager - Luxury Industry",
+    "azienda": "RETAIL SEARCH SRL - International Head Hunting For Fashion and Luxury Goods",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 52,
+    "link": "https://it.linkedin.com/jobs/view/ww-marketing-manager-luxury-industry-at-retail-search-srl-4501149194",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/influencer-talent-manager-at-grafton-recruitment-4501169303",
+    "data_invio": "2026-12-17",
+    "titolo": "Influencer & Talent Manager",
+    "azienda": "Grafton Recruitment",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/influencer-talent-manager-at-grafton-recruitment-4501169303",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/inside-business-developer-b2b-milano-at-satispay-4460028627",
+    "data_invio": "2026-12-17",
+    "titolo": "Inside Business Developer B2B - Milano",
+    "azienda": "Satispay",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 60,
+    "link": "https://it.linkedin.com/jobs/view/inside-business-developer-b2b-milano-at-satispay-4460028627",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/direttore-di-filiale-at-hays-4501195864",
+    "data_invio": "2026-12-17",
+    "titolo": "Direttore di Filiale",
+    "azienda": "Hays",
+    "citta": "Genova",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/direttore-di-filiale-at-hays-4501195864",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/country-marketing-manager-italy-poland-at-bauwatch-group-4501252192",
     "data_invio": "2026-12-15",
     "titolo": "Country Marketing Manager Italy & Poland",
@@ -4276,127 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 34,
     "link": "https://it.linkedin.com/jobs/view/project-manager-at-boolean-4497181847",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/responsabile-controllo-di-gestione-at-proposition-management-search-4494843078",
-    "data_invio": "2026-12-05",
-    "titolo": "Responsabile Controllo di Gestione",
-    "azienda": "ProPosition Management Search",
-    "citta": "Genova",
-    "portale": "LinkedIn",
-    "probabilita": 33,
-    "link": "https://it.linkedin.com/jobs/view/responsabile-controllo-di-gestione-at-proposition-management-search-4494843078",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/oliver-wyman-%E2%80%93energy-natural-resources-engagement-manager-m-f-d-at-oliver-wyman-4497646859",
-    "data_invio": "2026-12-05",
-    "titolo": "Oliver Wyman –Energy & Natural Resources -Engagement Manager (m/f/d)",
-    "azienda": "Oliver Wyman",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 33,
-    "link": "https://it.linkedin.com/jobs/view/oliver-wyman-%E2%80%93energy-natural-resources-engagement-manager-m-f-d-at-oliver-wyman-4497646859",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/sales-manager-at-ly-company-italia-aqualy-4497612726",
-    "data_invio": "2026-12-05",
-    "titolo": "Sales Manager",
-    "azienda": "Ly Company Italia - Aqualy",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 33,
-    "link": "https://it.linkedin.com/jobs/view/sales-manager-at-ly-company-italia-aqualy-4497612726",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/associate-manager-sales-hunting-italy-at-inpost-italy-4495405478",
-    "data_invio": "2026-12-05",
-    "titolo": "Associate Manager, Sales Hunting Italy",
-    "azienda": "InPost Italy",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 32,
-    "link": "https://it.linkedin.com/jobs/view/associate-manager-sales-hunting-italy-at-inpost-italy-4495405478",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/digital-campaign-marketing-specialist-at-youthquake-data-driven-company-4495472982",
-    "data_invio": "2026-12-05",
-    "titolo": "Digital Campaign Marketing Specialist",
-    "azienda": "Youthquake | a DGS Company",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 32,
-    "link": "https://it.linkedin.com/jobs/view/digital-campaign-marketing-specialist-at-youthquake-data-driven-company-4495472982",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/digital-campaign-marketing-specialist-at-youthquake-data-driven-company-4495494715",
-    "data_invio": "2026-12-05",
-    "titolo": "Digital Campaign Marketing Specialist",
-    "azienda": "Youthquake | a DGS Company",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 32,
-    "link": "https://it.linkedin.com/jobs/view/digital-campaign-marketing-specialist-at-youthquake-data-driven-company-4495494715",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/territory-manager-structural-heart-lombardia-at-abbott-4498207978",
-    "data_invio": "2026-12-05",
-    "titolo": "Territory Manager - Structural Heart - Lombardia",
-    "azienda": "Abbott",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 32,
-    "link": "https://it.linkedin.com/jobs/view/territory-manager-structural-heart-lombardia-at-abbott-4498207978",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/lead-software-test-engineer-at-skydance-4444968330",
-    "data_invio": "2026-12-05",
-    "titolo": "Lead Software Test Engineer",
-    "azienda": "Skydance",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 31,
-    "link": "https://it.linkedin.com/jobs/view/lead-software-test-engineer-at-skydance-4444968330",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/area-manager-lombardia-pharma-at-hays-4494544743",
-    "data_invio": "2026-12-05",
-    "titolo": "Area Manager Lombardia - Pharma",
-    "azienda": "Hays",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 31,
-    "link": "https://it.linkedin.com/jobs/view/area-manager-lombardia-pharma-at-hays-4494544743",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/school-manager-cernusco-sul-naviglio-at-kids-us-language-school-4497528961",
-    "data_invio": "2026-12-05",
-    "titolo": "School Manager - Cernusco sul Naviglio",
-    "azienda": "Kids&Us",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 31,
-    "link": "https://it.linkedin.com/jobs/view/school-manager-cernusco-sul-naviglio-at-kids-us-language-school-4497528961",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/senior-performance-marketing-manager-at-satispay-4487945006",
-    "data_invio": "2026-12-05",
-    "titolo": "Senior Performance Marketing Manager",
-    "azienda": "Satispay",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 29,
-    "link": "https://it.linkedin.com/jobs/view/senior-performance-marketing-manager-at-satispay-4487945006",
     "recruiter": ""
   }
 ]
