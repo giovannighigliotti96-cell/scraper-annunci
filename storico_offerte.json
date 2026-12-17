@@ -1,5 +1,115 @@
 [
   {
+    "job_id": "https://jobs.smartrecruiters.com/RadiusLimited/744000167663169",
+    "data_invio": "2026-12-17",
+    "titolo": "Marketing Manager",
+    "azienda": "Radius Limited",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 72,
+    "link": "https://jobs.smartrecruiters.com/RadiusLimited/744000167663169",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/retail-media-manager-at-reckitt-4503416944",
+    "data_invio": "2026-12-17",
+    "titolo": "Retail Media Manager",
+    "azienda": "Reckitt",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 60,
+    "link": "https://it.linkedin.com/jobs/view/retail-media-manager-at-reckitt-4503416944",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/responsabile-comunicazione-e-media-at-sncf-voyages-italia-4503446934",
+    "data_invio": "2026-12-17",
+    "titolo": "Responsabile Comunicazione e Media",
+    "azienda": "SNCF VOYAGES ITALIA",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/responsabile-comunicazione-e-media-at-sncf-voyages-italia-4503446934",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://gsknch.wd3.myworkdayjobs.com/gskcareers/job/Milan-via-Monte-Rosa/Integrated-Media-Director-SE-and-Wellness-Europe_544394-1",
+    "data_invio": "2026-12-17",
+    "titolo": "Integrated Media Director SE and Wellness Europe",
+    "azienda": "Gsknch",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 52,
+    "link": "https://gsknch.wd3.myworkdayjobs.com/gskcareers/job/Milan-via-Monte-Rosa/Integrated-Media-Director-SE-and-Wellness-Europe_544394-1",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/crm-innovation-specialist-at-elior-4503451907",
+    "data_invio": "2026-12-17",
+    "titolo": "CRM & innovation specialist",
+    "azienda": "Elior",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/crm-innovation-specialist-at-elior-4503451907",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/responsabile-sviluppo-rete-%E2%80%93-canale-tradizionale-at-execo-lavorare-felici-4501670444",
+    "data_invio": "2026-12-17",
+    "titolo": "Responsabile Sviluppo Rete – Canale Tradizionale",
+    "azienda": "EXECO - Lavorare felici",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/responsabile-sviluppo-rete-%E2%80%93-canale-tradizionale-at-execo-lavorare-felici-4501670444",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/business-development-specialist-at-alphaess-4503456407",
+    "data_invio": "2026-12-17",
+    "titolo": "Business Development Specialist",
+    "azienda": "AlphaESS",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/business-development-specialist-at-alphaess-4503456407",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/digital-advertising-specialist-at-witailer-4503061790",
+    "data_invio": "2026-12-17",
+    "titolo": "Digital Advertising Specialist",
+    "azienda": "Witailer",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/digital-advertising-specialist-at-witailer-4503061790",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://ch.linkedin.com/jobs/view/responsabile-ingegneria-di-processo-at-jobcourier-ch-4502320261",
+    "data_invio": "2026-12-17",
+    "titolo": "RESPONSABILE INGEGNERIA DI PROCESSO",
+    "azienda": "jobcourier.ch",
+    "citta": "Ticino",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://ch.linkedin.com/jobs/view/responsabile-ingegneria-di-processo-at-jobcourier-ch-4502320261",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Milano-Italy/AWS-Business-Development-Manager--public-sector-_R59109",
+    "data_invio": "2026-12-17",
+    "titolo": "AWS Business Development Manager (public sector)",
+    "azienda": "Synnex",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 50,
+    "link": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Milano-Italy/AWS-Business-Development-Manager--public-sector-_R59109",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/media-performance-marketing-manager-at-rinascente-4501137976",
     "data_invio": "2026-12-17",
     "titolo": "Media & Performance Marketing Manager",
@@ -4287,116 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 37,
     "link": "https://it.linkedin.com/jobs/view/retail-manager-italia-high-luxury-brand-milano-at-sidler-sa-4497676781",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/direttore-di-filiale-at-stef-4498503587",
-    "data_invio": "2026-12-05",
-    "titolo": "DIRETTORE DI FILIALE",
-    "azienda": "STEF",
-    "citta": "Genova",
-    "portale": "LinkedIn",
-    "probabilita": 37,
-    "link": "https://it.linkedin.com/jobs/view/direttore-di-filiale-at-stef-4498503587",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/commercial-director-italy-integrated-energy-solutions-m-f-at-enna-next-italia-4496107686",
-    "data_invio": "2026-12-05",
-    "titolo": "Commercial Director Italy - Integrated Energy Solutions (m/f)",
-    "azienda": "ENNA Next Italia",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 37,
-    "link": "https://it.linkedin.com/jobs/view/commercial-director-italy-integrated-energy-solutions-m-f-at-enna-next-italia-4496107686",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/banking-strategy-transformation-managing-consultant-at-capgemini-invent-4498529264",
-    "data_invio": "2026-12-05",
-    "titolo": "Banking Strategy & Transformation Managing Consultant",
-    "azienda": "Capgemini Invent",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 37,
-    "link": "https://it.linkedin.com/jobs/view/banking-strategy-transformation-managing-consultant-at-capgemini-invent-4498529264",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/chief-marketing-officer-food-retail-at-confidential-stealth-mode-4494862681",
-    "data_invio": "2026-12-05",
-    "titolo": "Chief Marketing Officer - Food Retail",
-    "azienda": "Confidential ( Stealth Mode )",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 36,
-    "link": "https://it.linkedin.com/jobs/view/chief-marketing-officer-food-retail-at-confidential-stealth-mode-4494862681",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/key-account-manager-fmcg-market-italy-at-stichd-4498546661",
-    "data_invio": "2026-12-05",
-    "titolo": "Key Account Manager FMCG Market Italy",
-    "azienda": "stichd",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 36,
-    "link": "https://it.linkedin.com/jobs/view/key-account-manager-fmcg-market-italy-at-stichd-4498546661",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://group.bnpparibas/en/careers/job-offer/internship-credit-analyst",
-    "data_invio": "2026-12-05",
-    "titolo": "Internship - Credit Analyst",
-    "azienda": "Arval",
-    "citta": "Milano",
-    "portale": "AziendeDirette",
-    "probabilita": 35,
-    "link": "https://group.bnpparibas/en/careers/job-offer/internship-credit-analyst",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://group.bnpparibas/en/careers/job-offer/internship-logistic-specialist-settore-automotive-2",
-    "data_invio": "2026-12-05",
-    "titolo": "INTERNSHIP - Logistic Specialist (settore Automotive)",
-    "azienda": "Arval",
-    "citta": "Milano",
-    "portale": "AziendeDirette",
-    "probabilita": 35,
-    "link": "https://group.bnpparibas/en/careers/job-offer/internship-logistic-specialist-settore-automotive-2",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/large-enterprise-sales-manager-at-lenovo-4497519727",
-    "data_invio": "2026-12-05",
-    "titolo": "Large Enterprise Sales Manager",
-    "azienda": "Lenovo",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 35,
-    "link": "https://it.linkedin.com/jobs/view/large-enterprise-sales-manager-at-lenovo-4497519727",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/sr-manager-global-lab-systems-and-technology-at-antech-diagnostics-4497517133",
-    "data_invio": "2026-12-05",
-    "titolo": "Sr. Manager, Global Lab Systems and Technology",
-    "azienda": "Antech Diagnostics",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 35,
-    "link": "https://it.linkedin.com/jobs/view/sr-manager-global-lab-systems-and-technology-at-antech-diagnostics-4497517133",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/project-manager-at-boolean-4497181847",
-    "data_invio": "2026-12-05",
-    "titolo": "Project Manager",
-    "azienda": "Boolean",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 34,
-    "link": "https://it.linkedin.com/jobs/view/project-manager-at-boolean-4497181847",
     "recruiter": ""
   }
 ]
