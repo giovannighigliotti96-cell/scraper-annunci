@@ -1,5 +1,49 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/head-of-marketing-at-euspert-4503632364",
+    "data_invio": "2026-12-21",
+    "titolo": "Head Of Marketing",
+    "azienda": "Euspert",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 76,
+    "link": "https://it.linkedin.com/jobs/view/head-of-marketing-at-euspert-4503632364",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/head-of-marketing-communication-at-zeta-service-4504804604",
+    "data_invio": "2026-12-21",
+    "titolo": "Head Of Marketing & Communication",
+    "azienda": "Zeta Service",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 74,
+    "link": "https://it.linkedin.com/jobs/view/head-of-marketing-communication-at-zeta-service-4504804604",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-b2b-crm-specialist-at-treatwell-4504810407",
+    "data_invio": "2026-12-21",
+    "titolo": "Senior B2B CRM Specialist",
+    "azienda": "Treatwell",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 60,
+    "link": "https://it.linkedin.com/jobs/view/senior-b2b-crm-specialist-at-treatwell-4504810407",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-marketing-specialist-at-tinexta-innovation-hub-4504579237",
+    "data_invio": "2026-12-21",
+    "titolo": "Senior Marketing Specialist",
+    "azienda": "Tinexta Innovation Hub",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/senior-marketing-specialist-at-tinexta-innovation-hub-4504579237",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://ch.linkedin.com/jobs/view/marketplace-partnerships-manager-%E2%80%93-europe-at-philipp-plein-4503098755",
     "data_invio": "2026-12-19",
     "titolo": "Marketplace Partnerships Manager – Europe",
@@ -4353,50 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 43,
     "link": "https://it.linkedin.com/jobs/view/sr-manager-europe-strategic-business-development-communication-at-lenovo-4497516701",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/emea-ap-sales-director-at-iama-risorse-umane-4498554511",
-    "data_invio": "2026-12-05",
-    "titolo": "EMEA-AP Sales Director",
-    "azienda": "IAMA Risorse Umane",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 43,
-    "link": "https://it.linkedin.com/jobs/view/emea-ap-sales-director-at-iama-risorse-umane-4498554511",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/b2b-sales-director-at-product-heroes-4497626583",
-    "data_invio": "2026-12-05",
-    "titolo": "B2B Sales Director",
-    "azienda": "Product Heroes",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 42,
-    "link": "https://it.linkedin.com/jobs/view/b2b-sales-director-at-product-heroes-4497626583",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/sales-manager-c-i-turnkey-projects-italy-f-m-d-at-canadian-solar-inc-4495411076",
-    "data_invio": "2026-12-05",
-    "titolo": "Sales Manager C & I Turnkey Projects - Italy (f/m/d)",
-    "azienda": "Canadian Solar Inc.",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 42,
-    "link": "https://it.linkedin.com/jobs/view/sales-manager-c-i-turnkey-projects-italy-f-m-d-at-canadian-solar-inc-4495411076",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://ch.linkedin.com/jobs/view/assistant-back-office-manager-tedesco-francese-fluenti-at-ambrofood-sa-4497683312",
-    "data_invio": "2026-12-05",
-    "titolo": "ASSISTANT BACK OFFICE MANAGER  (Tedesco/Francese- fluenti)",
-    "azienda": "Ambrofood SA",
-    "citta": "Ticino",
-    "portale": "LinkedIn",
-    "probabilita": 42,
-    "link": "https://ch.linkedin.com/jobs/view/assistant-back-office-manager-tedesco-francese-fluenti-at-ambrofood-sa-4497683312",
     "recruiter": ""
   }
 ]
