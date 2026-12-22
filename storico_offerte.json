@@ -1,5 +1,49 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/crm-loyalty-coordinator-at-penny-italia-4504821227",
+    "data_invio": "2026-12-22",
+    "titolo": "CRM & LOYALTY COORDINATOR",
+    "azienda": "PENNY Italia",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 70,
+    "link": "https://it.linkedin.com/jobs/view/crm-loyalty-coordinator-at-penny-italia-4504821227",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/crm-management-sales-marketing-at-ariston-group-4505122408",
+    "data_invio": "2026-12-22",
+    "titolo": "CRM MANAGEMENT - SALES & MARKETING",
+    "azienda": "Ariston Group",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 62,
+    "link": "https://it.linkedin.com/jobs/view/crm-management-sales-marketing-at-ariston-group-4505122408",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/head-of-mcbd-italy-at-r%C3%B6dl-italy-4503193967",
+    "data_invio": "2026-12-22",
+    "titolo": "Head of MCBD Italy",
+    "azienda": "RÖDL Italy",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 60,
+    "link": "https://it.linkedin.com/jobs/view/head-of-mcbd-italy-at-r%C3%B6dl-italy-4503193967",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://myportal.lhh.com/it/it/application/job-description/JN%20-112026-1207423",
+    "data_invio": "2026-12-22",
+    "titolo": "Digital Consultant - Centro Media - Milano",
+    "azienda": "SPRING PROFESSIONAL",
+    "citta": "Milano",
+    "portale": "LHH",
+    "probabilita": 58,
+    "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-112026-1207423?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/head-of-marketing-at-euspert-4503632364",
     "data_invio": "2026-12-21",
     "titolo": "Head Of Marketing",
@@ -4353,50 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 43,
     "link": "https://it.linkedin.com/jobs/view/multi-site-manager-at-deliveroo-4496913152",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/crm-manager-at-stella-mccartney-4495402743",
-    "data_invio": "2026-12-05",
-    "titolo": "CRM Manager",
-    "azienda": "Stella McCartney",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 43,
-    "link": "https://it.linkedin.com/jobs/view/crm-manager-at-stella-mccartney-4495402743",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/business-development-manager-%E2%80%93-nuclear-emea-capture-team-at-abb-4497666853",
-    "data_invio": "2026-12-05",
-    "titolo": "BUSINESS DEVELOPMENT MANAGER – NUCLEAR EMEA CAPTURE TEAM",
-    "azienda": "ABB",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 43,
-    "link": "https://it.linkedin.com/jobs/view/business-development-manager-%E2%80%93-nuclear-emea-capture-team-at-abb-4497666853",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/direttore-vendite-corporate-generative-ai-finance-ed-industria-at-scalata-ai-4496657440",
-    "data_invio": "2026-12-05",
-    "titolo": "Direttore Vendite Corporate - Generative AI - Finance ed Industria",
-    "azienda": "Scalata.ai",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 43,
-    "link": "https://it.linkedin.com/jobs/view/direttore-vendite-corporate-generative-ai-finance-ed-industria-at-scalata-ai-4496657440",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/sr-manager-europe-strategic-business-development-communication-at-lenovo-4497516701",
-    "data_invio": "2026-12-05",
-    "titolo": "Sr. Manager, Europe Strategic Business Development & Communication",
-    "azienda": "Lenovo",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 43,
-    "link": "https://it.linkedin.com/jobs/view/sr-manager-europe-strategic-business-development-communication-at-lenovo-4497516701",
     "recruiter": ""
   }
 ]
