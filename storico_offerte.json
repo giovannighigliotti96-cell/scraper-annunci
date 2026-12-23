@@ -1,5 +1,60 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/social-media-influencer-marketing-specialist-at-newprinces-group-4504810400",
+    "data_invio": "2026-12-23",
+    "titolo": "Social Media & Influencer Marketing Specialist",
+    "azienda": "NewPrinces Group",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 90,
+    "link": "https://it.linkedin.com/jobs/view/social-media-influencer-marketing-specialist-at-newprinces-group-4504810400",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/enterprise-marketing-manager-npc-at-roche-4505494319",
+    "data_invio": "2026-12-23",
+    "titolo": "Enterprise Marketing Manager NPC",
+    "azienda": "Roche",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 70,
+    "link": "https://it.linkedin.com/jobs/view/enterprise-marketing-manager-npc-at-roche-4505494319",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/sales-enablement-lead-at-jet-hr-4505613557",
+    "data_invio": "2026-12-23",
+    "titolo": "Sales Enablement Lead",
+    "azienda": "Jet HR",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 70,
+    "link": "https://it.linkedin.com/jobs/view/sales-enablement-lead-at-jet-hr-4505613557",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/account-executive-expansion-public-sector-at-autodesk-4495941135",
+    "data_invio": "2026-12-23",
+    "titolo": "Account Executive, Expansion (Public Sector)",
+    "azienda": "Autodesk",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/account-executive-expansion-public-sector-at-autodesk-4495941135",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/customer-success-manager-at-launchmetrics-4504497677",
+    "data_invio": "2026-12-23",
+    "titolo": "Customer Success Manager",
+    "azienda": "Launchmetrics",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/customer-success-manager-at-launchmetrics-4504497677",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/crm-loyalty-coordinator-at-penny-italia-4504821227",
     "data_invio": "2026-12-22",
     "titolo": "CRM & LOYALTY COORDINATOR",
@@ -4342,61 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 45,
     "link": "https://it.linkedin.com/jobs/view/manager-intelligent-automation-at-kpmg-italy-4496633216",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/group-it-manager-at-villa-partners-human-capital-solutions-4498570292",
-    "data_invio": "2026-12-05",
-    "titolo": "Group IT Manager",
-    "azienda": "Villa & Partners Executive Search",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 45,
-    "link": "https://it.linkedin.com/jobs/view/group-it-manager-at-villa-partners-human-capital-solutions-4498570292",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/managing-director-large-deals-europe-at-ntt-data-europe-latam-4494557608",
-    "data_invio": "2026-12-05",
-    "titolo": "Managing Director, Large Deals Europe",
-    "azienda": "NTT DATA Europe & Latam",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 44,
-    "link": "https://it.linkedin.com/jobs/view/managing-director-large-deals-europe-at-ntt-data-europe-latam-4494557608",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/development-support-specialist-at-zucchetti-4426966166",
-    "data_invio": "2026-12-05",
-    "titolo": "Development Support Specialist",
-    "azienda": "Zucchetti",
-    "citta": "Genova",
-    "portale": "LinkedIn",
-    "probabilita": 44,
-    "link": "https://it.linkedin.com/jobs/view/development-support-specialist-at-zucchetti-4426966166",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://ch.linkedin.com/jobs/view/food-service-manager-area-back-office-telemarketing-tedesco-francese-fluenti-at-ambrofood-sa-4498527922",
-    "data_invio": "2026-12-05",
-    "titolo": "FOOD SERVICE MANAGER - Area Back Office - Telemarketing (Tedesco/Francese- fluenti)",
-    "azienda": "Ambrofood SA",
-    "citta": "Ticino",
-    "portale": "LinkedIn",
-    "probabilita": 44,
-    "link": "https://ch.linkedin.com/jobs/view/food-service-manager-area-back-office-telemarketing-tedesco-francese-fluenti-at-ambrofood-sa-4498527922",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/multi-site-manager-at-deliveroo-4496913152",
-    "data_invio": "2026-12-05",
-    "titolo": "Multi Site Manager",
-    "azienda": "Deliveroo",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 43,
-    "link": "https://it.linkedin.com/jobs/view/multi-site-manager-at-deliveroo-4496913152",
     "recruiter": ""
   }
 ]
