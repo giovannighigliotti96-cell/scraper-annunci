@@ -1,5 +1,49 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/brand-manager-at-lhh-4504933858",
+    "data_invio": "2026-12-24",
+    "titolo": "Brand Manager",
+    "azienda": "LHH",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 90,
+    "link": "https://it.linkedin.com/jobs/view/brand-manager-at-lhh-4504933858",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/ecommerce-specialist-at-taller-marmo-4505187884",
+    "data_invio": "2026-12-24",
+    "titolo": "Ecommerce Specialist",
+    "azienda": "Taller Marmo",
+    "citta": "Remoto",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/ecommerce-specialist-at-taller-marmo-4505187884",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/ai-transformation-architect-ral-fino-a-65-000-%E2%82%AC-at-datapizza-4505952731",
+    "data_invio": "2026-12-24",
+    "titolo": "AI Transformation Architect [Ral fino a 65.000 €]",
+    "azienda": "Datapizza",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/ai-transformation-architect-ral-fino-a-65-000-%E2%82%AC-at-datapizza-4505952731",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/digital-campaign-specialist-at-il-sole-24-ore-4495829774",
+    "data_invio": "2026-12-24",
+    "titolo": "Digital Campaign Specialist",
+    "azienda": "Il Sole 24 Ore",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/digital-campaign-specialist-at-il-sole-24-ore-4495829774",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/social-media-influencer-marketing-specialist-at-newprinces-group-4504810400",
     "data_invio": "2026-12-23",
     "titolo": "Social Media & Influencer Marketing Specialist",
@@ -4353,50 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 47,
     "link": "https://it.linkedin.com/jobs/view/direttore-generale-studio-legale-e-fiscale-at-treelead-4494544643",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://deloittecm.avature.net/en_US/careers/JobDetail/Manager-Up-Financial-Crime/11275",
-    "data_invio": "2026-12-05",
-    "titolo": "Manager Up - Financial Crime",
-    "azienda": "Deloitte Italia",
-    "citta": "Milano",
-    "portale": "AziendeDirette",
-    "probabilita": 46,
-    "link": "https://deloittecm.avature.net/en_US/careers/JobDetail/Manager-Up-Financial-Crime/11275",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://ch.linkedin.com/jobs/view/junior-relationship-manager-at-vontobel-4462233624",
-    "data_invio": "2026-12-05",
-    "titolo": "Junior Relationship Manager",
-    "azienda": "Vontobel",
-    "citta": "Ticino",
-    "portale": "LinkedIn",
-    "probabilita": 46,
-    "link": "https://ch.linkedin.com/jobs/view/junior-relationship-manager-at-vontobel-4462233624",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/export-area-manager-at-claire-joster-4494860821",
-    "data_invio": "2026-12-05",
-    "titolo": "Export Area Manager",
-    "azienda": "Claire Joster | People first",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 45,
-    "link": "https://it.linkedin.com/jobs/view/export-area-manager-at-claire-joster-4494860821",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/manager-intelligent-automation-at-kpmg-italy-4496633216",
-    "data_invio": "2026-12-05",
-    "titolo": "Manager Intelligent Automation",
-    "azienda": "KPMG Italy",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 45,
-    "link": "https://it.linkedin.com/jobs/view/manager-intelligent-automation-at-kpmg-italy-4496633216",
     "recruiter": ""
   }
 ]
