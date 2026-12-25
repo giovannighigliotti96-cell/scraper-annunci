@@ -1,10 +1,11 @@
 {
   "LinkedIn": {
-    "ultime_offerte": 241,
+    "ultime_offerte": 293,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-25T11:58:34",
+    "ultimo_run": "2026-12-25T15:04:25",
     "ultimo_errore": "",
     "storico_conteggi": [
+      293,
       241,
       257,
       316,
@@ -43,19 +44,19 @@
       262,
       206,
       198,
-      189,
-      178
+      189
     ]
   },
   "MichaelPage": {
     "ultime_offerte": 343,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-25T11:58:34",
+    "ultimo_run": "2026-12-25T15:04:25",
     "ultimo_errore": "",
     "storico_conteggi": [
       343,
       343,
       343,
+      343,
       344,
       344,
       343,
@@ -91,7 +92,6 @@
       345,
       343,
       343,
-      344,
       344
     ]
   },
@@ -102,11 +102,12 @@
     "ultimo_errore": ""
   },
   "Wyser": {
-    "ultime_offerte": 13,
+    "ultime_offerte": 25,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-25T11:58:34",
+    "ultimo_run": "2026-12-25T15:04:25",
     "ultimo_errore": "",
     "storico_conteggi": [
+      25,
       13,
       17,
       17,
@@ -145,16 +146,16 @@
       19,
       29,
       19,
-      18,
       18
     ]
   },
   "LHH": {
     "ultime_offerte": 269,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-25T11:58:34",
+    "ultimo_run": "2026-12-25T15:04:25",
     "ultimo_errore": "",
     "storico_conteggi": [
+      269,
       269,
       269,
       271,
@@ -193,8 +194,7 @@
       268,
       265,
       267,
-      268,
-      267
+      268
     ]
   },
   "GiGroup": {
@@ -212,9 +212,10 @@
   "IQMSelezione": {
     "ultime_offerte": 46,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-25T11:58:34",
+    "ultimo_run": "2026-12-25T15:04:25",
     "ultimo_errore": "",
     "storico_conteggi": [
+      46,
       46,
       46,
       46,
@@ -253,14 +254,13 @@
       52,
       51,
       51,
-      51,
       51
     ]
   },
   "PRAXI": {
     "ultime_offerte": 64,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-25T11:58:34",
+    "ultimo_run": "2026-12-25T15:04:25",
     "ultimo_errore": "",
     "storico_conteggi": [
       64,
@@ -273,6 +273,7 @@
       64,
       64,
       64,
+      64,
       65,
       65,
       65,
@@ -301,7 +302,6 @@
       67,
       66,
       66,
-      65,
       65
     ]
   },
@@ -362,7 +362,7 @@
   "ReverseGroup": {
     "ultime_offerte": 21,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-25T11:58:34",
+    "ultimo_run": "2026-12-25T15:04:25",
     "ultimo_errore": "",
     "storico_conteggi": [
       21,
@@ -393,9 +393,9 @@
       21,
       21,
       21,
-      20,
       21,
       20,
+      21,
       20,
       20,
       20,
@@ -414,11 +414,12 @@
     "ultimo_errore": ""
   },
   "AziendeDirette": {
-    "ultime_offerte": 317,
+    "ultime_offerte": 318,
     "run_a_zero": 0,
-    "ultimo_run": "2026-12-25T11:58:34",
+    "ultimo_run": "2026-12-25T15:04:25",
     "ultimo_errore": "",
     "storico_conteggi": [
+      318,
       317,
       297,
       246,
@@ -457,14 +458,13 @@
       291,
       291,
       291,
-      293,
-      295
+      293
     ]
   },
   "JobsCh": {
     "ultime_offerte": 0,
-    "run_a_zero": 38,
-    "ultimo_run": "2026-12-25T11:58:34",
+    "run_a_zero": 39,
+    "ultimo_run": "2026-12-25T15:04:25",
     "ultimo_errore": "",
     "storico_conteggi": [
       0,
@@ -505,8 +505,8 @@
       0,
       0,
       0,
-      1,
-      0
+      0,
+      1
     ]
   }
 }
