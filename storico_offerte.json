@@ -1,5 +1,38 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/head-of-digital-omnichannel-at-asbc-4504221441",
+    "data_invio": "2026-12-25",
+    "titolo": "Head of Digital & Omnichannel",
+    "azienda": "ASBC",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 90,
+    "link": "https://it.linkedin.com/jobs/view/head-of-digital-omnichannel-at-asbc-4504221441",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/growth-marketer-at-tennistalker-4505903943",
+    "data_invio": "2026-12-25",
+    "titolo": "Growth Marketer",
+    "azienda": "TennisTalker",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 80,
+    "link": "https://it.linkedin.com/jobs/view/growth-marketer-at-tennistalker-4505903943",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/assistant-brand-manager-sottilette-f-m-x-at-mondel%C4%93z-international-4498195865",
+    "data_invio": "2026-12-25",
+    "titolo": "Assistant Brand Manager Sottilette F/M/X",
+    "azienda": "Mondelēz International",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 75,
+    "link": "https://it.linkedin.com/jobs/view/assistant-brand-manager-sottilette-f-m-x-at-mondel%C4%93z-international-4498195865",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/brand-manager-at-lhh-4504933858",
     "data_invio": "2026-12-24",
     "titolo": "Brand Manager",
@@ -4364,39 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 50,
     "link": "https://ch.linkedin.com/jobs/view/director-pos-omnichannel-marketplace-engineering-at-vf-corporation-4480452848",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://ch.linkedin.com/jobs/view/store-planning-construction-project-manager-at-living-italian-luxury-4496102683",
-    "data_invio": "2026-12-05",
-    "titolo": "STORE PLANNING & CONSTRUCTION PROJECT MANAGER",
-    "azienda": "Living Italian Luxury",
-    "citta": "Ticino",
-    "portale": "LinkedIn",
-    "probabilita": 50,
-    "link": "https://ch.linkedin.com/jobs/view/store-planning-construction-project-manager-at-living-italian-luxury-4496102683",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://ch.linkedin.com/jobs/view/solution-manager-architect-with-avaloq-experience-at-avaloq-4496100868",
-    "data_invio": "2026-12-05",
-    "titolo": "Solution Manager - Architect (with Avaloq Experience)",
-    "azienda": "Avaloq",
-    "citta": "Ticino",
-    "portale": "LinkedIn",
-    "probabilita": 48,
-    "link": "https://ch.linkedin.com/jobs/view/solution-manager-architect-with-avaloq-experience-at-avaloq-4496100868",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/direttore-generale-studio-legale-e-fiscale-at-treelead-4494544643",
-    "data_invio": "2026-12-05",
-    "titolo": "Direttore Generale - Studio Legale e Fiscale",
-    "azienda": "TreeLead",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 47,
-    "link": "https://it.linkedin.com/jobs/view/direttore-generale-studio-legale-e-fiscale-at-treelead-4494544643",
     "recruiter": ""
   }
 ]
