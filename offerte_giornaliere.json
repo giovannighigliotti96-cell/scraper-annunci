@@ -355,5 +355,26 @@
     "valutato_da": "euristica",
     "recruiter": "",
     "modello": ""
+  },
+  {
+    "title": "AI Strategist",
+    "company": "TeamSystem",
+    "portal": "AziendeDirette",
+    "link": "https://teamsystem.wd103.myworkdayjobs.com/TeamSystem/job/Italy-Milano/AI-Strategist_JR0000001988",
+    "date": "2026-12-23",
+    "snippet": "Italy, Milano",
+    "match_level": "Base",
+    "match_count": 0,
+    "city": "Milano",
+    "work_mode": "unverified",
+    "fetch_status": "http_error",
+    "probabilita": 0,
+    "motivazione": "Testo dell'annuncio non recuperato: punteggio indicativo, calcolato dal solo titolo.",
+    "testo_completo": "Italy, Milano",
+    "ral": "",
+    "dettaglio_modalita": "",
+    "valutato_da": "euristica",
+    "recruiter": "",
+    "modello": ""
   }
 ]
