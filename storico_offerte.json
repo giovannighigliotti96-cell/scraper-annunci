@@ -1,5 +1,82 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/head-of-digital-marketing-at-lexia-4504779652",
+    "data_invio": "2026-12-28",
+    "titolo": "Head of Digital Marketing",
+    "azienda": "LEXIA",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 78,
+    "link": "https://it.linkedin.com/jobs/view/head-of-digital-marketing-at-lexia-4504779652",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/tiktok-shop-commercial-lead-milan-at-tiktok-4505503415",
+    "data_invio": "2026-12-28",
+    "titolo": "TikTok Shop - Commercial Lead, Milan",
+    "azienda": "TikTok",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 60,
+    "link": "https://it.linkedin.com/jobs/view/tiktok-shop-commercial-lead-milan-at-tiktok-4505503415",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://efuf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/22272",
+    "data_invio": "2026-12-28",
+    "titolo": "Global Digital Marketing Cloud & Analytics Sr Specialist – Tagging",
+    "azienda": "Amplifon",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 50,
+    "link": "https://efuf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/22272",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://efuf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/22277",
+    "data_invio": "2026-12-28",
+    "titolo": "Global Marketing Platform Senior Specialist",
+    "azienda": "Amplifon",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 50,
+    "link": "https://efuf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/it/sites/CX_1/job/22277",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://jobs.smartrecruiters.com/RedBull/744000168771171",
+    "data_invio": "2026-12-28",
+    "titolo": "Senior Social Media Strategist",
+    "azienda": "Red Bull",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 50,
+    "link": "https://jobs.smartrecruiters.com/RedBull/744000168771171",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://jobs.smartrecruiters.com/METGroup/744000168517669",
+    "data_invio": "2026-12-28",
+    "titolo": "B2B Digital Growth Lead",
+    "azienda": "MET Group",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 50,
+    "link": "https://jobs.smartrecruiters.com/METGroup/744000168517669",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://weroad.teamtailor.com/jobs/8908089-ambassador-community-engagement-experience-manager",
+    "data_invio": "2026-12-28",
+    "titolo": "Ambassador & Community Engagement & Experience Manager",
+    "azienda": "WeRoad",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 50,
+    "link": "https://weroad.teamtailor.com/jobs/8908089-ambassador-community-engagement-experience-manager",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/social-media-manager-at-connessioni-pro-4506624500",
     "data_invio": "2026-12-27",
     "titolo": "Social Media Manager",
@@ -4320,83 +4397,6 @@
     "portale": "LHH",
     "probabilita": 55,
     "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-122026-1213255?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/project-manager-%E2%80%93-maersk-project-logistics-at-a-p-moller-maersk-4498533648",
-    "data_invio": "2026-12-05",
-    "titolo": "Project Manager – Maersk Project Logistics",
-    "azienda": "A.P. Moller - Maersk",
-    "citta": "Genova",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/project-manager-%E2%80%93-maersk-project-logistics-at-a-p-moller-maersk-4498533648",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/direttore-di-stabilimento-at-s-you-italia-4495404576",
-    "data_invio": "2026-12-05",
-    "titolo": "Direttore di Stabilimento",
-    "azienda": "S&you Italia",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/direttore-di-stabilimento-at-s-you-italia-4495404576",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/marketing-junior-automation-analyst-milano-at-kpmg-italy-4481366329",
-    "data_invio": "2026-12-05",
-    "titolo": "Marketing Junior Automation Analyst - Milano",
-    "azienda": "KPMG Italy",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/marketing-junior-automation-analyst-milano-at-kpmg-italy-4481366329",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/seo-specialist-at-workfully-4482820378",
-    "data_invio": "2026-12-05",
-    "titolo": "SEO Specialist",
-    "azienda": "workfully",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/seo-specialist-at-workfully-4482820378",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/junior-dialysis-marketing-specialist-at-vivisol-4495477369",
-    "data_invio": "2026-12-05",
-    "titolo": "Junior Dialysis Marketing Specialist",
-    "azienda": "VIVISOL",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/junior-dialysis-marketing-specialist-at-vivisol-4495477369",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.wyser-search.com/offerte-lavoro-dettaglio/engineering-machinery/planning-e-program-manager-milano/1416651/",
-    "data_invio": "2026-12-05",
-    "titolo": "Planning & Program Manager",
-    "azienda": "Azienda non specificata",
-    "citta": "Milano",
-    "portale": "Wyser",
-    "probabilita": 55,
-    "link": "https://it.wyser-search.com/offerte-lavoro-dettaglio/engineering-machinery/planning-e-program-manager-milano/1416651/",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://ch.linkedin.com/jobs/view/senior-executive-architect-direttore-lavori-bellinzonese-o-luganese-at-randstad-switzerland-4496113086",
-    "data_invio": "2026-12-05",
-    "titolo": "Senior Executive Architect / Direttore Lavori - Bellinzonese o Luganese",
-    "azienda": "Randstad Switzerland",
-    "citta": "Ticino",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://ch.linkedin.com/jobs/view/senior-executive-architect-direttore-lavori-bellinzonese-o-luganese-at-randstad-switzerland-4496113086",
     "recruiter": ""
   }
 ]
