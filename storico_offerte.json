@@ -1,5 +1,38 @@
 [
   {
+    "job_id": "https://jobs.lever.co/veepee/e4b91dbf-acae-4076-901f-889a7596033a",
+    "data_invio": "2026-12-29",
+    "titolo": "Head of CRM Engagement, Conversion & Promotions (F/M/X) - Permanent",
+    "azienda": "veepee",
+    "citta": "Milano",
+    "portale": "ATS diretto",
+    "probabilita": 76,
+    "link": "https://jobs.lever.co/veepee/e4b91dbf-acae-4076-901f-889a7596033a",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/creative-strategist-at-lotrek-human-before-digital-4505007836",
+    "data_invio": "2026-12-29",
+    "titolo": "Creative Strategist",
+    "azienda": "Lotrek | Human Before Digital",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/creative-strategist-at-lotrek-human-before-digital-4505007836",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/digital-performance-specialist-milano-ibrido-at-pinalli-4507040459",
+    "data_invio": "2026-12-29",
+    "titolo": "Digital Performance Specialist | Milano (ibrido)",
+    "azienda": "Pinalli",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/digital-performance-specialist-milano-ibrido-at-pinalli-4507040459",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/head-of-digital-marketing-at-lexia-4504779652",
     "data_invio": "2026-12-28",
     "titolo": "Head of Digital Marketing",
@@ -4364,39 +4397,6 @@
     "portale": "LHH",
     "probabilita": 55,
     "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-122026-1212887?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Milano---Piazza-Tre-Torri-2/Advisory-Intern-Consultant-Operations-Ambito-Financial-Services--Banking---Insurance--Asset-and-Wealth-Management----Milano_608585WD-3/apply",
-    "data_invio": "2026-12-05",
-    "titolo": "Advisory Intern Consultant Operations Ambito Asset and Wealth Management - Milano",
-    "azienda": "PwC Italia",
-    "citta": "Milano",
-    "portale": "AziendeDirette",
-    "probabilita": 55,
-    "link": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers/job/Milano---Piazza-Tre-Torri-2/Advisory-Intern-Consultant-Operations-Ambito-Financial-Services--Banking---Insurance--Asset-and-Wealth-Management----Milano_608585WD-3/apply",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/personalised-marketing-assistant-manager-all-genders-welcome-at-kia-europe-4497316506",
-    "data_invio": "2026-12-05",
-    "titolo": "Personalised Marketing Assistant Manager (All Genders Welcome)",
-    "azienda": "Kia Europe",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/personalised-marketing-assistant-manager-all-genders-welcome-at-kia-europe-4497316506",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://myportal.lhh.com/it/it/application/job-description/JN%20-122026-1213255",
-    "data_invio": "2026-12-05",
-    "titolo": "Sales & Event executive",
-    "azienda": "BADENOCH + CLARK",
-    "citta": "Milano",
-    "portale": "LHH",
-    "probabilita": 55,
-    "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-122026-1213255?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
     "recruiter": ""
   }
 ]
