@@ -1,5 +1,27 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/support-customer-interaction-management-at-adecco-4505373664",
+    "data_invio": "2026-12-30",
+    "titolo": "Support Customer Interaction Management",
+    "azienda": "Adecco",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/support-customer-interaction-management-at-adecco-4505373664",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-sales-specialist-ftse-russell%E2%80%93italy-region-at-lseg-4481993391",
+    "data_invio": "2026-12-30",
+    "titolo": "Senior Sales Specialist, FTSE Russell–Italy Region",
+    "azienda": "LSEG",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/senior-sales-specialist-ftse-russell%E2%80%93italy-region-at-lseg-4481993391",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://jobs.lever.co/veepee/e4b91dbf-acae-4076-901f-889a7596033a",
     "data_invio": "2026-12-29",
     "titolo": "Head of CRM Engagement, Conversion & Promotions (F/M/X) - Permanent",
@@ -4375,28 +4397,6 @@
     "portale": "LinkedIn",
     "probabilita": 55,
     "link": "https://it.linkedin.com/jobs/view/territory-manager-johnson-johnson-medtech-nord-est-italy-at-johnson-johnson-medtech-4497689761",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://myportal.lhh.com/it/it/application/job-description/JN%20-122026-1212801",
-    "data_invio": "2026-12-05",
-    "titolo": "Talent Acquisition Specialist",
-    "azienda": "SPRING PROFESSIONAL",
-    "citta": "Milano",
-    "portale": "LHH",
-    "probabilita": 55,
-    "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-122026-1212801?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://myportal.lhh.com/it/it/application/job-description/JN%20-122026-1212887",
-    "data_invio": "2026-12-05",
-    "titolo": "M&A Manager",
-    "azienda": "SPRING PROFESSIONAL",
-    "citta": "Milano",
-    "portale": "LHH",
-    "probabilita": 55,
-    "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-122026-1212887?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
     "recruiter": ""
   }
 ]
