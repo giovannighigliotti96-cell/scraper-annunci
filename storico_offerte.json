@@ -1,5 +1,60 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-marketing-manager-at-fidelity-international-4507590578",
+    "data_invio": "2026-12-31",
+    "titolo": "Senior Marketing Manager",
+    "azienda": "Fidelity International",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 55,
+    "link": "https://it.linkedin.com/jobs/view/senior-marketing-manager-at-fidelity-international-4507590578",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/account-representative-intern-early-career-2027-at-amazon-4471100123",
+    "data_invio": "2026-12-31",
+    "titolo": "Account Representative Intern, Early Career - 2027",
+    "azienda": "Amazon",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/account-representative-intern-early-career-2027-at-amazon-4471100123",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/in-store-customer-experience-manager-boutique-milano-at-herm%C3%A8s-4499640732",
+    "data_invio": "2026-12-31",
+    "titolo": "In Store Customer Experience Manager - Boutique Milano",
+    "azienda": "Hermès",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/in-store-customer-experience-manager-boutique-milano-at-herm%C3%A8s-4499640732",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/senior-product-engineer-i-node-php-at-docebo-4500276182",
+    "data_invio": "2026-12-31",
+    "titolo": "Senior Product Engineer I - Node & PHP",
+    "azienda": "Docebo",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/senior-product-engineer-i-node-php-at-docebo-4500276182",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/digital-marketing-performance-crm-specialist-at-cds-la-tua-casa-della-salute-4507501360",
+    "data_invio": "2026-12-31",
+    "titolo": "Digital Marketing Performance & CRM Specialist",
+    "azienda": "CDS - La tua Casa della Salute",
+    "citta": "Genova",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/digital-marketing-performance-crm-specialist-at-cds-la-tua-casa-della-salute-4507501360",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/support-customer-interaction-management-at-adecco-4505373664",
     "data_invio": "2026-12-30",
     "titolo": "Support Customer Interaction Management",
@@ -4342,61 +4397,6 @@
     "portale": "LHH",
     "probabilita": 55,
     "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-112026-1209223?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/social-content-lead-at-together-4497693797",
-    "data_invio": "2026-12-05",
-    "titolo": "Social & Content Lead",
-    "azienda": "Together",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/social-content-lead-at-together-4497693797",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/manager-key-accounts-hotels-at-airbnb-4482118164",
-    "data_invio": "2026-12-05",
-    "titolo": "Manager, Key Accounts - Hotels",
-    "azienda": "Airbnb",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/manager-key-accounts-hotels-at-airbnb-4482118164",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/direttore-operativo-business-hotels-at-lvg-hotel-collection-4492091356",
-    "data_invio": "2026-12-05",
-    "titolo": "Direttore Operativo - Business Hotels",
-    "azienda": "LVG Hotel Collection",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/direttore-operativo-business-hotels-at-lvg-hotel-collection-4492091356",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/service-sales-manager-at-valmet-4497675992",
-    "data_invio": "2026-12-05",
-    "titolo": "Service Sales Manager",
-    "azienda": "Valmet",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/service-sales-manager-at-valmet-4497675992",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/territory-manager-johnson-johnson-medtech-nord-est-italy-at-johnson-johnson-medtech-4497689761",
-    "data_invio": "2026-12-05",
-    "titolo": "Territory Manager |Johnson & Johnson MedTech | Nord-Est Italy",
-    "azienda": "Johnson & Johnson MedTech",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/territory-manager-johnson-johnson-medtech-nord-est-italy-at-johnson-johnson-medtech-4497689761",
     "recruiter": ""
   }
 ]
