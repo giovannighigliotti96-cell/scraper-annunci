@@ -1,5 +1,82 @@
 [
   {
+    "job_id": "https://it.linkedin.com/jobs/view/digital-sales-account-horeca-genova-e-ventimiglia-at-grafton-recruitment-4505756983",
+    "data_invio": "2027-01-01",
+    "titolo": "Digital Sales Account - Horeca - Genova e Ventimiglia",
+    "azienda": "Grafton Recruitment",
+    "citta": "Genova",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/digital-sales-account-horeca-genova-e-ventimiglia-at-grafton-recruitment-4505756983",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/internal-sales-specialist-nutanix-at-td-synnex-italy-4505760807",
+    "data_invio": "2027-01-01",
+    "titolo": "Internal Sales Specialist Nutanix",
+    "azienda": "TD SYNNEX Italy",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/internal-sales-specialist-nutanix-at-td-synnex-italy-4505760807",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://ch.linkedin.com/jobs/view/customer-quality-electronics-specialist-80-100%25-at-abb-4495046722",
+    "data_invio": "2027-01-01",
+    "titolo": "Customer Quality Electronics Specialist (80 - 100%)",
+    "azienda": "ABB",
+    "citta": "Ticino",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://ch.linkedin.com/jobs/view/customer-quality-electronics-specialist-80-100%25-at-abb-4495046722",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/solution-sales-expert-supply-chain-management-at-sap-4362661235",
+    "data_invio": "2027-01-01",
+    "titolo": "Solution Sales Expert - Supply Chain Management",
+    "azienda": "SAP",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/solution-sales-expert-supply-chain-management-at-sap-4362661235",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/customer-success-sales-specialist-cisco-at-ingram-micro-4491888065",
+    "data_invio": "2027-01-01",
+    "titolo": "Customer Success Sales Specialist CISCO",
+    "azienda": "Ingram Micro",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/customer-success-sales-specialist-cisco-at-ingram-micro-4491888065",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/customer-success-manager-smb-italian-market-milan-at-lexroom-4507807489",
+    "data_invio": "2027-01-01",
+    "titolo": "Customer Success Manager SMB | Italian Market (Milan)",
+    "azienda": "Lexroom",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/customer-success-manager-smb-italian-market-milan-at-lexroom-4507807489",
+    "recruiter": ""
+  },
+  {
+    "job_id": "https://it.linkedin.com/jobs/view/dtit-business-solutions-%E2%80%93-system-engineering-cad-service-delivery-manager-at-stmicroelectronics-italia-4500446403",
+    "data_invio": "2027-01-01",
+    "titolo": "DTIT - Business Solutions – System Engineering - CAD Service Delivery Manager",
+    "azienda": "STMicroelectronics Italia",
+    "citta": "Milano",
+    "portale": "LinkedIn",
+    "probabilita": 50,
+    "link": "https://it.linkedin.com/jobs/view/dtit-business-solutions-%E2%80%93-system-engineering-cad-service-delivery-manager-at-stmicroelectronics-italia-4500446403",
+    "recruiter": ""
+  },
+  {
     "job_id": "https://it.linkedin.com/jobs/view/senior-marketing-manager-at-fidelity-international-4507590578",
     "data_invio": "2026-12-31",
     "titolo": "Senior Marketing Manager",
@@ -4320,83 +4397,6 @@
     "portale": "AziendeDirette",
     "probabilita": 55,
     "link": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/IT-Project-Management---Associate---Milano--ADV-_637855WD-2/apply",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Advisory-Associate-Consultant---Growth---Business-Model-Reinvention---Milano-ADV_775707WD/apply",
-    "data_invio": "2026-12-05",
-    "titolo": "Advisory Associate Consultant - Growth & Business Model Reinvention - Milano ADV",
-    "azienda": "PwC Italia",
-    "citta": "Milano",
-    "portale": "AziendeDirette",
-    "probabilita": 55,
-    "link": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Advisory-Associate-Consultant---Growth---Business-Model-Reinvention---Milano-ADV_775707WD/apply",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/digital-director-at-omnicom-media-italy-4495193875",
-    "data_invio": "2026-12-05",
-    "titolo": "Digital Director",
-    "azienda": "Omnicom Media Italy",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/digital-director-at-omnicom-media-italy-4495193875",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/export-area-manager-europa-lighting-decorativo-at-hays-4495401623",
-    "data_invio": "2026-12-05",
-    "titolo": "Export Area Manager Europa - Lighting Decorativo",
-    "azienda": "Hays",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/export-area-manager-europa-lighting-decorativo-at-hays-4495401623",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.linkedin.com/jobs/view/it-applications-manager-at-wyser-4495401690",
-    "data_invio": "2026-12-05",
-    "titolo": "IT APPLICATIONS MANAGER",
-    "azienda": "Wyser",
-    "citta": "Milano",
-    "portale": "LinkedIn",
-    "probabilita": 55,
-    "link": "https://it.linkedin.com/jobs/view/it-applications-manager-at-wyser-4495401690",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://it.wyser-search.com/offerte-lavoro-dettaglio/horeca-generalista/corporate-revenue-manager-milano/1415459/",
-    "data_invio": "2026-12-05",
-    "titolo": "Corporate Revenue Manager",
-    "azienda": "Azienda non specificata",
-    "citta": "Milano",
-    "portale": "Wyser",
-    "probabilita": 55,
-    "link": "https://it.wyser-search.com/offerte-lavoro-dettaglio/horeca-generalista/corporate-revenue-manager-milano/1415459/",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://myportal.lhh.com/it/it/application/job-description/JN%20-112026-1206191",
-    "data_invio": "2026-12-05",
-    "titolo": "Head of Finance",
-    "azienda": "BADENOCH + CLARK",
-    "citta": "Milano",
-    "portale": "LHH",
-    "probabilita": 55,
-    "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-112026-1206191?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
-    "recruiter": ""
-  },
-  {
-    "job_id": "https://myportal.lhh.com/it/it/application/job-description/JN%20-112026-1209223",
-    "data_invio": "2026-12-05",
-    "titolo": "Building Manager - Servizi Immobiliari (Nord Italia)",
-    "azienda": "BADENOCH + CLARK",
-    "citta": "Milano",
-    "portale": "LHH",
-    "probabilita": 55,
-    "link": "https://myportal.lhh.com/it/it/application/job-description/JN%20-112026-1209223?queryState=eyJ0ZW5hbnRJZCI6IjIyMyIsInVzZXJGbG93Ijoiam9iQXBwbHlfcG9ydGFsIn0=&utm_source=websites&source=websites",
     "recruiter": ""
   }
 ]
